@@ -1,0 +1,2 @@
+PASS: inverter
+tb_inverter.v:7: $finish called at 2 (1s)

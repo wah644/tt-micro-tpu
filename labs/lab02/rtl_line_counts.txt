@@ -1,0 +1,8 @@
+     163 project.v
+     115 tpu_array.v
+      35 tpu_brick.v
+     197 tpu_exec.v
+     378 tpu_host_if.v
+     180 tpu_pe.v
+     107 tpu_psum_bank.v
+    1175 total

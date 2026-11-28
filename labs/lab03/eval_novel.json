@@ -1,0 +1,123 @@
+{
+  "params": "Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=0)",
+  "sparsity": {
+    "w0_a0": {
+      "zskip1": {
+        "pe_active": 230,
+        "pe_valid": 240,
+        "active_fraction": 0.958,
+        "mult_input_toggles": 796
+      },
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 796
+      }
+    },
+    "w0_a25": {
+      "zskip1": {
+        "pe_active": 153,
+        "pe_valid": 240,
+        "active_fraction": 0.637,
+        "mult_input_toggles": 582
+      },
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 640
+      }
+    },
+    "w0_a50": {
+      "zskip1": {
+        "pe_active": 120,
+        "pe_valid": 240,
+        "active_fraction": 0.5,
+        "mult_input_toggles": 464
+      },
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 464
+      }
+    },
+    "w0_a75": {
+      "zskip1": {
+        "pe_active": 41,
+        "pe_valid": 240,
+        "active_fraction": 0.171,
+        "mult_input_toggles": 180
+      },
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 204
+      }
+    },
+    "w50_a0": {
+      "zskip1": {
+        "pe_active": 112,
+        "pe_valid": 240,
+        "active_fraction": 0.467,
+        "mult_input_toggles": 406
+      },
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 712
+      }
+    },
+    "w50_a25": {
+      "zskip1": {
+        "pe_active": 64,
+        "pe_valid": 240,
+        "active_fraction": 0.267,
+        "mult_input_toggles": 288
+      },
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 600
+      }
+    },
+    "w50_a50": {
+      "zskip1": {
+        "pe_active": 58,
+        "pe_valid": 240,
+        "active_fraction": 0.242,
+        "mult_input_toggles": 244
+      },
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 416
+      }
+    },
+    "w50_a75": {
+      "zskip1": {
+        "pe_active": 17,
+        "pe_valid": 240,
+        "active_fraction": 0.071,
+        "mult_input_toggles": 74
+      },
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 148
+      }
+    }
+  },
+  "cycles": {
+    "M": 1,
+    "T": 2,
+    "chained_busy": 6,
+    "drained_busy": 10
+  }
+}

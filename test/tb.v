@@ -1,8 +1,10 @@
 `default_nettype none
 `timescale 1ns / 1ps
 
-/* This testbench just instantiates the module and makes some convenient wires
-   that can be driven / tested by the cocotb test.py.
+/* Testbench wrapper for the Micro-TPU: instantiates the design and makes
+   convenient wires that are driven / checked by the cocotb tests in
+   test.py. For RTL parameter studies, pass e.g. -DP_WDEPTH=4 -DP_ACCW=16
+   (see Makefile); the gate-level test always uses the hardened defaults.
 */
 module tb ();
 
@@ -27,8 +29,7 @@ module tb ();
   wire VGND = 1'b0;
 `endif
 
-  // Replace tt_um_example with your module name:
-  tt_um_example user_project (
+  tt_um_wah644_micro_tpu user_project (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
@@ -45,5 +46,33 @@ module tb ();
       .clk    (clk),      // clock
       .rst_n  (rst_n)     // not reset
   );
+
+`ifndef GL_TEST
+  // optional RTL parameter overrides for sweeps / the INT4 baseline
+`ifdef P_MIXED
+  defparam user_project.MIXED = `P_MIXED;
+`endif
+`ifdef P_PACKED
+  defparam user_project.PACKED = `P_PACKED;
+`endif
+`ifdef P_ZSKIP
+  defparam user_project.ZSKIP = `P_ZSKIP;
+`endif
+`ifdef P_WDEPTH
+  defparam user_project.WDEPTH = `P_WDEPTH;
+`endif
+`ifdef P_MROWS
+  defparam user_project.MROWS = `P_MROWS;
+`endif
+`ifdef P_ACCW
+  defparam user_project.ACCW = `P_ACCW;
+`endif
+`ifdef P_CNTW
+  defparam user_project.CNTW = `P_CNTW;
+`endif
+`ifdef P_INREG
+  defparam user_project.INREG = `P_INREG;
+`endif
+`endif
 
 endmodule

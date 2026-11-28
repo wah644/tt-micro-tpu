@@ -1,0 +1,43 @@
+{
+  "params": "Params(mixed=0, packed=0, zskip=0, wdepth=2, accw=12, mrows=1, cntw=0, inreg=0)",
+  "sparsity": {
+    "0.0": {
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 792
+      }
+    },
+    "0.25": {
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 660
+      }
+    },
+    "0.5": {
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 444
+      }
+    },
+    "0.75": {
+      "zskip0": {
+        "pe_active": 240,
+        "pe_valid": 240,
+        "active_fraction": 1.0,
+        "mult_input_toggles": 176
+      }
+    }
+  },
+  "cycles": {
+    "M": 1,
+    "T": 2,
+    "chained_busy": 6,
+    "drained_busy": 10
+  }
+}

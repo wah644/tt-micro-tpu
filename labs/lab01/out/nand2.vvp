@@ -1,0 +1,85 @@
+#! /opt/homebrew/Cellar/icarus-verilog/13.0/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/system.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/vhdl_sys.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/vhdl_textio.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/v2005_math.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/va_math.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/13.0/lib/ivl/v2009.vpi";
+S_0x102d7d0a0 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0x102d7c280 .scope module, "tb_nand2" "tb_nand2" 3 1;
+ .timescale 0 0;
+v0x102d83f70_0 .var "a", 0 0;
+v0x102d84010_0 .var "b", 0 0;
+v0x102d840d0_0 .net "y", 0 0, L_0x102d84260;  1 drivers
+S_0x102d7c400 .scope module, "dut" "nand2" 3 3, 4 1 0, S_0x102d7c280;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "a";
+    .port_info 1 /INPUT 1 "b";
+    .port_info 2 /OUTPUT 1 "y";
+L_0x102d841b0 .functor AND 1, v0x102d83f70_0, v0x102d84010_0, C4<1>, C4<1>;
+L_0x102d84260 .functor NOT 1, L_0x102d841b0, C4<0>, C4<0>, C4<0>;
+v0x102d83c00_0 .net *"_ivl_0", 0 0, L_0x102d841b0;  1 drivers
+v0x102d83d60_0 .net "a", 0 0, v0x102d83f70_0;  1 drivers
+v0x102d83e10_0 .net "b", 0 0, v0x102d84010_0;  1 drivers
+v0x102d83ed0_0 .net "y", 0 0, L_0x102d84260;  alias, 1 drivers
+    .scope S_0x102d7c280;
+T_0 ;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x102d83f70_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x102d84010_0, 0, 1;
+    %delay 1, 0;
+    %load/vec4 v0x102d840d0_0;
+    %pad/u 32;
+    %cmpi/ne 1, 0, 32;
+    %jmp/0xz  T_0.0, 6;
+    %vpi_call/w 3 5 "$fatal", 32'sb00000000000000000000000000000001, "00 failed" {0 0 0};
+T_0.0 ;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x102d83f70_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x102d84010_0, 0, 1;
+    %delay 1, 0;
+    %load/vec4 v0x102d840d0_0;
+    %pad/u 32;
+    %cmpi/ne 1, 0, 32;
+    %jmp/0xz  T_0.2, 6;
+    %vpi_call/w 3 6 "$fatal", 32'sb00000000000000000000000000000001, "01 failed" {0 0 0};
+T_0.2 ;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x102d83f70_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x102d84010_0, 0, 1;
+    %delay 1, 0;
+    %load/vec4 v0x102d840d0_0;
+    %pad/u 32;
+    %cmpi/ne 1, 0, 32;
+    %jmp/0xz  T_0.4, 6;
+    %vpi_call/w 3 7 "$fatal", 32'sb00000000000000000000000000000001, "10 failed" {0 0 0};
+T_0.4 ;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x102d83f70_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x102d84010_0, 0, 1;
+    %delay 1, 0;
+    %load/vec4 v0x102d840d0_0;
+    %pad/u 32;
+    %cmpi/ne 0, 0, 32;
+    %jmp/0xz  T_0.6, 6;
+    %vpi_call/w 3 8 "$fatal", 32'sb00000000000000000000000000000001, "11 failed" {0 0 0};
+T_0.6 ;
+    %vpi_call/w 3 9 "$display", "PASS: nand2" {0 0 0};
+    %vpi_call/w 3 9 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "tb_nand2.v";
+    "nand2.v";

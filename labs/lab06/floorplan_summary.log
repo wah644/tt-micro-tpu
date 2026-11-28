@@ -1,0 +1,11 @@
+[INFO IFP-0001] Added 39 rows of 607 site GF018hv5v_mcu_sc7.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 346.640 160.720 ) um
+[INFO IFP-0101] Core BBox: (  3.360  3.920 ) ( 343.280 156.800 ) um
+[INFO IFP-0102] Core area:                        51966.970 um^2
+[INFO IFP-0103] Total instances area:             33516.314 um^2
+[INFO IFP-0104] Effective utilization:                0.645
+[INFO IFP-0105] Number of instances:                   1297
+[INFO IFP-0030] Inserted 0 tiecells using gf180mcu_fd_sc_mcu7t5v0__tiel/ZN.
+[INFO IFP-0030] Inserted 0 tiecells using gf180mcu_fd_sc_mcu7t5v0__tieh/Z.
+[INFO TAP-0004] Inserted 78 endcaps.
+[INFO TAP-0005] Inserted 348 tapcells.

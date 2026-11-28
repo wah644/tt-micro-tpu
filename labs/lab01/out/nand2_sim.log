@@ -1,0 +1,2 @@
+PASS: nand2
+tb_nand2.v:9: $finish called at 4 (1s)

@@ -1,0 +1,315 @@
+Reading timing models for corner max_ss_125C_3v00…
+Reading timing library for the 'max_ss_125C_3v00' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00.lib'…
+Reading timing models for corner max_tt_025C_3v30…
+Reading timing library for the 'max_tt_025C_3v30' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib'…
+Reading timing models for corner min_ff_n40C_3v60…
+Reading timing library for the 'min_ff_n40C_3v60' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_3v60.lib'…
+Reading timing models for corner nom_ss_125C_3v00…
+Reading timing library for the 'nom_ss_125C_3v00' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00.lib'…
+[WARNING STA-1140] /Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00.lib line 17, library gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00 already exists.
+Reading timing models for corner nom_tt_025C_3v30…
+Reading timing library for the 'nom_tt_025C_3v30' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib'…
+[WARNING STA-1140] /Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib line 17, library gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30 already exists.
+Reading timing models for corner max_ff_n40C_3v60…
+Reading timing library for the 'max_ff_n40C_3v60' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_3v60.lib'…
+[WARNING STA-1140] /Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_3v60.lib line 17, library gf180mcu_fd_sc_mcu7t5v0__ff_n40C_3v60 already exists.
+Reading timing models for corner min_ss_125C_3v00…
+Reading timing library for the 'min_ss_125C_3v00' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00.lib'…
+[WARNING STA-1140] /Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00.lib line 17, library gf180mcu_fd_sc_mcu7t5v0__ss_125C_3v00 already exists.
+Reading timing models for corner min_tt_025C_3v30…
+Reading timing library for the 'min_tt_025C_3v30' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib'…
+[WARNING STA-1140] /Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib line 17, library gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30 already exists.
+Reading timing models for corner nom_ff_n40C_3v60…
+Reading timing library for the 'nom_ff_n40C_3v60' corner at '/Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_3v60.lib'…
+[WARNING STA-1140] /Volumes/Shuttle/ccen621/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__ff_n40C_3v60.lib line 17, library gf180mcu_fd_sc_mcu7t5v0__ff_n40C_3v60 already exists.
+Reading OpenROAD database at '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/39-openroad-globalrouting/tt_um_wah644_micro_tpu.odb'…
+Reading design constraints file at '/nix/store/f8bhalkl3s4vjwd7g271xz92bra8yrm5-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 8.0
+[INFO] Setting input delay to: 8.0
+[INFO] Setting load to: 0.07291
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+[INFO] Setting signal min routing layer to: Metal2 and clock min routing layer to Metal2. 
+[INFO] Setting signal max routing layer to: Metal4 and clock max routing layer to Metal4. 
++ global_route -congestion_iterations 50 -verbose -allow_congestion
+[INFO GRT-0020] Min routing layer: Metal2
+[INFO GRT-0021] Max routing layer: Metal4
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer Metal1  Track-Pitch = 0.5600  line-2-Via Pitch: 0.4750
+[INFO GRT-0088] Layer Metal2  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0088] Layer Metal3  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0088] Layer Metal4  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 18 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 21
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+Metal1     Horizontal          0             0          0.00%
+Metal2     Vertical        10152          6786          33.16%
+Metal3     Horizontal      11102          7394          33.40%
+Metal4     Vertical        10152          6786          33.16%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0197] Via related to pin nodes: 8349
+[INFO GRT-0198] Via related Steiner nodes: 105
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 10332
+[INFO GRT-0112] Final usage 3D: 36991
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+Metal1               0             0            0.00%             0 /  0 /  0
+Metal2            6786          2756           40.61%             0 /  0 /  0
+Metal3            7394          3203           43.32%             0 /  0 /  0
+Metal4            6786            36            0.53%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            20966          5995           28.59%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 80505 um
+[INFO GRT-0014] Routed nets: 1434
+[INFO GRT-0303] Global routing runtime = 00:00:00
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 25.0 -cap_margin 10.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |      1450
+       10 |     +0.0% |       0 |       0 |             0 |      1440
+       20 |     +0.0% |       0 |       0 |             0 |      1430
+       30 |     +0.0% |       0 |       0 |             0 |      1420
+       40 |     +0.0% |       0 |       0 |             0 |      1410
+       50 |     +0.0% |       0 |       0 |             0 |      1400
+       60 |     +0.0% |       0 |       0 |             0 |      1390
+       70 |     +0.0% |       0 |       0 |             0 |      1380
+       80 |     +0.0% |       0 |       0 |             0 |      1370
+       90 |     +0.0% |       0 |       0 |             0 |      1360
+      100 |     +0.0% |       0 |       0 |             0 |      1350
+      110 |     +0.0% |       0 |       0 |             0 |      1340
+      120 |     +0.0% |       0 |       0 |             0 |      1330
+      130 |     +0.0% |       0 |       0 |             0 |      1320
+      140 |     +0.0% |       0 |       0 |             0 |      1310
+      150 |     +0.0% |       0 |       0 |             0 |      1300
+      160 |     +0.0% |       0 |       0 |             0 |      1290
+      170 |     +0.0% |       0 |       0 |             0 |      1280
+      180 |     +0.0% |       1 |       0 |             0 |      1270
+      190 |     +0.0% |       1 |       0 |             0 |      1260
+      200 |     +0.0% |       1 |       0 |             0 |      1250
+      210 |     +0.0% |       1 |       0 |             0 |      1240
+      220 |     +0.0% |       1 |       0 |             0 |      1230
+      230 |     +0.0% |       1 |       0 |             0 |      1220
+      240 |     +0.1% |       2 |       0 |             0 |      1210
+      250 |     +0.1% |       2 |       0 |             0 |      1200
+      260 |     +0.1% |       2 |       0 |             0 |      1190
+      270 |     +0.1% |       2 |       0 |             0 |      1180
+      280 |     +0.1% |       2 |       0 |             0 |      1170
+      290 |     +0.1% |       2 |       0 |             0 |      1160
+      300 |     +0.1% |       2 |       0 |             0 |      1150
+      310 |     +0.1% |       2 |       0 |             0 |      1140
+      320 |     +0.1% |       2 |       0 |             0 |      1130
+      330 |     +0.1% |       2 |       0 |             0 |      1120
+      340 |     +0.1% |       4 |       0 |             0 |      1110
+      350 |     +0.1% |       4 |       0 |             0 |      1100
+      360 |     +0.1% |       4 |       0 |             0 |      1090
+      370 |     +0.1% |       4 |       0 |             0 |      1080
+      380 |     +0.1% |       4 |       0 |             0 |      1070
+      390 |     +0.1% |       4 |       0 |             0 |      1060
+      400 |     +0.1% |       4 |       0 |             0 |      1050
+      410 |     +0.1% |       4 |       0 |             0 |      1040
+      420 |     +0.1% |       4 |       0 |             0 |      1030
+      430 |     +0.1% |       4 |       0 |             0 |      1020
+      440 |     +0.1% |       4 |       0 |             0 |      1010
+      450 |     +0.1% |       4 |       0 |             0 |      1000
+      460 |     +0.2% |       5 |       0 |             0 |       990
+      470 |     +0.2% |       5 |       0 |             0 |       980
+      480 |     +0.2% |       5 |       0 |             0 |       970
+      490 |     +0.2% |       5 |       0 |             0 |       960
+      500 |     +0.2% |       5 |       0 |             0 |       950
+      510 |     +0.2% |       5 |       0 |             0 |       940
+      520 |     +0.2% |       5 |       0 |             0 |       930
+      530 |     +0.2% |       5 |       0 |             0 |       920
+      540 |     +0.2% |       5 |       0 |             0 |       910
+      550 |     +0.2% |       6 |       0 |             0 |       900
+      560 |     +0.2% |       6 |       0 |             0 |       890
+      570 |     +0.2% |       6 |       0 |             0 |       880
+      580 |     +0.2% |       6 |       0 |             0 |       870
+      590 |     +0.2% |       6 |       0 |             0 |       860
+      600 |     +0.2% |       6 |       0 |             0 |       850
+      610 |     +0.2% |       6 |       0 |             0 |       840
+      620 |     +0.2% |       6 |       0 |             0 |       830
+      630 |     +0.2% |       7 |       0 |             0 |       820
+      640 |     +0.3% |       9 |       0 |             0 |       810
+      650 |     +0.3% |       9 |       0 |             0 |       800
+      660 |     +0.3% |      10 |       0 |             0 |       790
+      670 |     +0.3% |      10 |       0 |             0 |       780
+      680 |     +0.3% |      10 |       0 |             0 |       770
+      690 |     +0.3% |      10 |       0 |             0 |       760
+      700 |     +0.3% |      10 |       0 |             0 |       750
+      710 |     +0.3% |      10 |       0 |             0 |       740
+      720 |     +0.3% |      10 |       0 |             0 |       730
+      730 |     +0.3% |      10 |       0 |             0 |       720
+      740 |     +0.3% |      10 |       0 |             0 |       710
+      750 |     +0.3% |      10 |       0 |             0 |       700
+      760 |     +0.3% |      10 |       0 |             0 |       690
+      770 |     +0.3% |      10 |       0 |             0 |       680
+      780 |     +0.3% |      10 |       0 |             0 |       670
+      790 |     +0.3% |      10 |       0 |             0 |       660
+      800 |     +0.3% |      10 |       0 |             0 |       650
+      810 |     +0.3% |      10 |       0 |             0 |       640
+      820 |     +0.3% |      10 |       0 |             0 |       630
+      830 |     +0.3% |      10 |       0 |             0 |       620
+      840 |     +0.3% |      10 |       0 |             0 |       610
+      850 |     +0.3% |      10 |       0 |             0 |       600
+      860 |     +0.3% |      10 |       0 |             0 |       590
+      870 |     +0.3% |      10 |       0 |             0 |       580
+      880 |     +0.3% |      10 |       0 |             0 |       570
+      890 |     +0.3% |      10 |       0 |             0 |       560
+      900 |     +0.3% |      10 |       0 |             0 |       550
+      910 |     +0.3% |      10 |       0 |             0 |       540
+      920 |     +0.3% |      10 |       0 |             0 |       530
+      930 |     +0.3% |      10 |       0 |             0 |       520
+      940 |     +0.3% |      10 |       0 |             0 |       510
+      950 |     +0.3% |      10 |       0 |             0 |       500
+      960 |     +0.3% |      10 |       0 |             0 |       490
+      970 |     +0.3% |      10 |       0 |             0 |       480
+      980 |     +0.3% |      10 |       0 |             0 |       470
+      990 |     +0.3% |      10 |       0 |             0 |       460
+     1000 |     +0.4% |      11 |       0 |             0 |       450
+     1010 |     +0.4% |      11 |       0 |             0 |       440
+     1020 |     +0.4% |      11 |       0 |             0 |       430
+     1030 |     +0.4% |      11 |       0 |             0 |       420
+     1040 |     +0.4% |      11 |       0 |             0 |       410
+     1050 |     +0.4% |      11 |       0 |             0 |       400
+     1060 |     +0.4% |      11 |       0 |             0 |       390
+     1070 |     +0.4% |      12 |       0 |             0 |       380
+     1080 |     +0.4% |      13 |       0 |             1 |       370
+     1090 |     +0.4% |      13 |       0 |             1 |       360
+     1100 |     +0.4% |      14 |       0 |             1 |       350
+     1110 |     +0.4% |      14 |       0 |             1 |       340
+     1120 |     +0.4% |      14 |       0 |             1 |       330
+     1130 |     +0.4% |      14 |       0 |             1 |       320
+     1140 |     +0.4% |      14 |       0 |             1 |       310
+     1150 |     +0.4% |      14 |       0 |             1 |       300
+     1160 |     +0.4% |      14 |       0 |             1 |       290
+     1170 |     +0.4% |      14 |       0 |             1 |       280
+     1180 |     +0.4% |      14 |       0 |             1 |       270
+     1190 |     +0.4% |      14 |       0 |             1 |       260
+     1200 |     +0.4% |      14 |       0 |             1 |       250
+     1210 |     +0.4% |      14 |       0 |             1 |       240
+     1220 |     +0.4% |      14 |       0 |             1 |       230
+     1230 |     +0.4% |      14 |       0 |             1 |       220
+     1240 |     +0.4% |      14 |       0 |             1 |       210
+     1250 |     +0.4% |      14 |       0 |             1 |       200
+     1260 |     +0.4% |      14 |       0 |             1 |       190
+     1270 |     +0.4% |      14 |       0 |             1 |       180
+     1280 |     +0.4% |      14 |       0 |             1 |       170
+     1290 |     +0.4% |      14 |       0 |             1 |       160
+     1300 |     +0.4% |      14 |       0 |             1 |       150
+     1310 |     +0.4% |      14 |       0 |             1 |       140
+     1320 |     +0.4% |      14 |       0 |             1 |       130
+     1330 |     +0.4% |      14 |       0 |             1 |       120
+     1340 |     +0.4% |      14 |       0 |             1 |       110
+     1350 |     +0.4% |      14 |       0 |             1 |       100
+     1360 |     +0.4% |      14 |       0 |             1 |        90
+     1370 |     +0.4% |      14 |       0 |             1 |        80
+     1380 |     +0.4% |      14 |       0 |             1 |        70
+     1390 |     +0.4% |      14 |       0 |             1 |        60
+     1400 |     +0.4% |      14 |       0 |             1 |        50
+     1410 |     +0.4% |      14 |       0 |             1 |        40
+     1420 |     +0.4% |      14 |       0 |             1 |        30
+     1430 |     +0.4% |      14 |       0 |             1 |        20
+     1440 |     +0.4% |      14 |       0 |             1 |        10
+     1450 |     +0.4% |      14 |       0 |             1 |         0
+    final |     +0.4% |      14 |       0 |             1 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 14 slew violations.
+[INFO RSZ-0039] Resized 14 instances.
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement        435.1 u
+average displacement        0.2 u
+max displacement           23.5 u
+original HPWL           45505.7 u
+legalized HPWL          48103.5 u
+delta HPWL                    6 %
+
+[INFO DPL-0020] Mirrored 669 instances
+[INFO DPL-0021] HPWL before           48103.5 u
+[INFO DPL-0022] HPWL after            46078.9 u
+[INFO DPL-0023] HPWL delta               -4.2 %
++ global_route -congestion_iterations 50 -verbose -allow_congestion
+[INFO GRT-0020] Min routing layer: Metal2
+[INFO GRT-0021] Max routing layer: Metal4
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer Metal1  Track-Pitch = 0.5600  line-2-Via Pitch: 0.4750
+[INFO GRT-0088] Layer Metal2  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0088] Layer Metal3  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0088] Layer Metal4  Track-Pitch = 0.5600  line-2-Via Pitch: 0.5600
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 18 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 21
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+Metal1     Horizontal          0             0          0.00%
+Metal2     Vertical        10152          6786          33.16%
+Metal3     Horizontal      11102          7394          33.40%
+Metal4     Vertical        10152          6786          33.16%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0197] Via related to pin nodes: 8361
+[INFO GRT-0198] Via related Steiner nodes: 117
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 10375
+[INFO GRT-0112] Final usage 3D: 37189
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+Metal1               0             0            0.00%             0 /  0 /  0
+Metal2            6786          2787           41.07%             0 /  0 /  0
+Metal3            7394          3244           43.87%             0 /  0 /  0
+Metal4            6786            33            0.49%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            20966          6064           28.92%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 81354 um
+[INFO GRT-0014] Routed nets: 1434
+[INFO GRT-0303] Global routing runtime = 00:00:00
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Endcap cell                              78     342.45
+  Tap cell                                348    1527.86
+  Tie cell                                  1       8.78
+  Buffer                                   15     263.42
+  Clock buffer                             19    1110.77
+  Timing Repair Buffer                    102    2203.98
+  Inverter                                 95     851.74
+  Clock inverter                           13     285.38
+  Sequential cell                         194   13544.38
+  Multi-Input combinational cell          992   22693.98
+  Total                                  1857   42832.74
+Writing OpenROAD database to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/41-openroad-repairdesignpostgrt/tt_um_wah644_micro_tpu.odb'…
+Writing netlist to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/41-openroad-repairdesignpostgrt/tt_um_wah644_micro_tpu.nl.v'…
+Writing powered netlist to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/41-openroad-repairdesignpostgrt/tt_um_wah644_micro_tpu.pnl.v'…
+Writing layout to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/41-openroad-repairdesignpostgrt/tt_um_wah644_micro_tpu.def'…
+Writing timing constraints to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/41-openroad-repairdesignpostgrt/tt_um_wah644_micro_tpu.sdc'…

@@ -1,0 +1,14 @@
+# Release manifest -- 2026-11-28 19:23 +04
+source commit (template base): e0d770f2c5683019858465324f6a4c36e94504db
+librelane: 3.0.14
+pdk: {  "FLOW_NAME": "LibreLane",  "FLOW_VERSION": "3.0.14",  "PDK": "gf180mcuD",  "PDK_SOURCE": "open_pdks",  "PDK_VERSION": "54435919abffb937387ec956209f9cf5fd2dfbee"}
+
+sha256 checksums:
+beb2d2dab14e3b5ab52547a4ab8e545b7236ddec182ef06a3d339b1a86e029fb  gds/tt_um_wah644_micro_tpu.gds
+2a6859fc1a55c135ada9f801f4b4e046c5c2cfe42bba9bda672303c638a8c8fd  lef/tt_um_wah644_micro_tpu.lef
+8f6fec4465e68ec17c59d7ac1d3547963f87a7f9f27ea177f13f0a7f33cb44d2  nl/tt_um_wah644_micro_tpu.nl.v
+88dec8a1362e86668fa661050ea0d52dccacadac257edbe7d89d23c77f7782c3  pnl/tt_um_wah644_micro_tpu.pnl.v
+25d0529dc6d90875c200fe338fd79969b40933d610744ae3abb51a2781a69f14  spef/max/tt_um_wah644_micro_tpu.max.spef
+8fd092b4af8dd2088d4af1ca80d5a15838e3eada6568fddda486d6ef25dfa501  spef/min/tt_um_wah644_micro_tpu.min.spef
+86a0965efa330fa19c631abf86a1ced602cb113d58835f2c602143802ea0dce5  spef/nom/tt_um_wah644_micro_tpu.nom.spef
+081bed5088072b1f2d9c6cd0540a8ac38326141378aba7a32e22fe809ea8ab90  sdc/tt_um_wah644_micro_tpu.sdc

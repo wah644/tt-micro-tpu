@@ -13,11 +13,22 @@
 
   "//": "PL_TARGET_DENSITY_PCT - You can increase this if Global Placement fails with error GPL-0302.",
   "//": "Users have reported that values up to 80 worked well for them.",
-  "PL_TARGET_DENSITY_PCT": 60,
+  "PL_TARGET_DENSITY_PCT": 70,
 
   "//": "CLOCK_PERIOD - Increase this in case you are getting setup time violations.",
   "//": "The value is in nanoseconds, so 20ns == 50MHz.",
-  "CLOCK_PERIOD": 20,
+  "//": "Micro-TPU: 40 ns (25 MHz) closes setup/hold at all 9 corners (labs 5 and 12).",
+  "CLOCK_PERIOD": 40,
+
+  "//": "Micro-TPU (CCEN 621) design-repair settings, chosen by the lab 8-12 sweeps:",
+  "//": "max fanout 20 (default 10) lets CTS build a 17-buffer clock tree instead of 49,",
+  "//": "post-global-route repair fixes slew with real wire loads, and wider slew",
+  "//": "margins remove almost all max-transition violations at the slow corner.",
+  "MAX_FANOUT_CONSTRAINT": 20,
+  "DESIGN_REPAIR_MAX_SLEW_PCT": 30,
+  "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 25,
+  "RUN_POST_GRT_DESIGN_REPAIR": 1,
+  "RUN_POST_GRT_RESIZER_TIMING": 1,
 
   "//": "Hold slack margin - Increase them in case you are getting hold violations.",
   "PL_RESIZER_HOLD_SLACK_MARGIN": 0.1,

@@ -1,42 +1,59 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
-# Tiny Tapeout Verilog Project Template
+# Mixed-Precision 2x2 Micro-TPU (Tiny Tapeout GF180)
 
-- [Read the documentation for project](docs/info.md)
+CCEN 621/785 Open-Source ASIC Design, Project 2 by Wahaj Ahmed.
 
-## What is Tiny Tapeout?
+A 2x2 weight-stationary systolic array, like a tiny Google TPU, that fits in one Tiny Tapeout
+GF180MCU tile (346.64 x 160.72 um). Every processing element (PE) multiplies signed
+**INT4 or INT2** numbers, chosen per PE and per weight tile. The precision tag travels with
+the data, so the PEs change precision in the middle of a stream without draining the
+array. Zero operands are isolated so that the multipliers stop switching.
 
-Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital and analog designs manufactured on a real chip.
+- How the chip works, the pinout and the protocol: [docs/info.md](docs/info.md)
+- Every experiment that was run: [labs/experiments.md](labs/experiments.md)
 
-To learn more and get started, visit https://tinytapeout.com.
+## Final results (official run `runs/wokwi`, LibreLane 3.0.14, gf180mcuD)
 
-## Set up your Verilog project
+| metric | value |
+|---|---|
+| clock | 25 MHz (40 ns), closes at all 9 PVT/RC corners |
+| worst setup slack | +11.05 ns (slow 125 C / 3.0 V / max RC); +23.7 ns typical |
+| worst hold slack | +0.19 ns (fast corner) |
+| functional cell area A_logic | 40,962 um^2 (1,431 cells, 194 flip-flops) |
+| Ugross = A_logic / A_tile | **73.5 %** (target >= 60 %) |
+| Ucore = A_logic / A_core | 78.8 % |
+| routing DRC / Magic DRC / KLayout GF180 DRC | 0 / 0 / pass |
+| LVS (Netgen) | circuits match uniquely |
+| antenna violations | 0 |
+| Tiny Tapeout precheck | 12/12 checks pass |
+| tests | 13/13 cocotb tests pass on RTL **and** on the gate-level netlist |
 
-1. Add your Verilog files to the `src` folder.
-2. Edit the [info.yaml](info.yaml) and update information about your project, paying special attention to the `source_files` and `top_module` properties. If you are upgrading an existing Tiny Tapeout project, check out our [online info.yaml migration tool](https://tinytapeout.github.io/tt-yaml-upgrade-tool/).
-3. Edit [docs/info.md](docs/info.md) and add a description of your project.
-4. Adapt the testbench to your design. See [test/README.md](test/README.md) for more information.
+## Repository layout
 
-The GitHub action will automatically build the ASIC files using [LibreLane](https://www.zerotoasiccourse.com/terminology/librelane/).
+| path | contents |
+|---|---|
+| `src/` | Verilog RTL: `project.v` (TT top), `tpu_host_if.v`, `tpu_exec.v`, `tpu_array.v`, `tpu_pe.v`, `tpu_brick.v`, `tpu_psum_bank.v`; `config.json` (flow settings) |
+| `test/` | cocotb tests (`test.py`), golden model (`tpu_model.py`), host driver (`tpu_host.py`), evaluation (`eval.py`), waveform scenario (`wave.py`) |
+| `labs/labNN/` | evidence for each of the 15 course labs (logs, reports, scripts) |
+| `labs/figures/` | diagrams and charts, with the scripts that make them |
+| `docs/info.md` | Tiny Tapeout datasheet |
 
-## Enable GitHub actions to build the results page
+## Reproduce
 
-- [Enabling GitHub Pages](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
+```sh
+source ~/ccen621/env.sh                        # venv, PDK_ROOT, PDK=gf180mcuD
+cd test && make -B                             # RTL regression (13 tests)
+cd .. && python3 tt/tt_tool.py --pdk $PDK --create-user-config
+python3 tt/tt_tool.py --pdk $PDK --harden      # full RTL -> GDS flow (about 2.5 min)
+cp runs/wokwi/final/pnl/*.pnl.v test/gate_level_netlist.v
+cd test && make -B GATES=yes                   # gate-level regression
+```
 
-## Resources
+## Credits
 
-- [FAQ](https://tinytapeout.com/faq/)
-- [Digital design lessons](https://tinytapeout.com/digital_design/)
-- [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
-- [Join the community](https://tinytapeout.com/discord)
-- [Build your design locally](https://www.tinytapeout.com/guides/local-hardening/)
-
-## What next?
-
-- [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
-- Share your project on your social network of choice:
-  - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
-  - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
-  - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
-  - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
+- Base design idea: [RVCE-ECE/Systolic-array](https://github.com/RVCE-ECE/Systolic-array) (Dilip C et al., Apache-2.0):
+  weight-stationary 2x2 PE array, shared masked multiplier, zero-operand skip.
+- Background: Jouppi et al., *In-Datacenter Performance Analysis of a TPU* (2017);
+  Sharma et al., *Bit Fusion* (2018).
+- Tiny Tapeout GF180 template and tools: [TinyTapeout](https://tinytapeout.com).

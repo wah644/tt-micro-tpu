@@ -11,3 +11,9 @@ test/sim_build
 test/__pycache__/
 test/results.xml
 test/gate_level_netlist.v
+
+# local-only (CCEN 621 setup)
+tt/
+test/eval_results.json
+__pycache__/
+labs/lab04/arith_study/*.log

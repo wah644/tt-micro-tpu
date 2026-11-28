@@ -1,0 +1,16 @@
+# Lab 01 version manifest — generated 2026-11-28 15:43:09 +04
+host: macOS 27.0.1 arm64
+python (venv): Python 3.12.16
+librelane (pip): Version: 3.0.14
+librelane docker image: ghcr.io/librelane/librelane:3.0.14 f91b21d75f79
+docker: client 29.6.2 / server 29.6.2
+ciel (PDK manager): Version: 2.6.1
+PDK: gf180mcuD   PDK_ROOT: /Volumes/Shuttle/ccen621/pdk
+PDK version hash (ciel):
+54435919abffb937387ec956209f9cf5fd2dfbee
+yosys: Yosys 0.71+post (git sha1 5628c13240f670b97aaaca3d47940c4afb8ff572, Release, AppleClang clang++ 21.0.0.21000401)
+iverilog: Icarus Verilog version 13.0 (stable) (v13_0)
+cocotb (venv): Version: 2.1.0
+template commit: e0d770f2c5683019858465324f6a4c36e94504db (test: use cocotb_tools.check_results to detect failed tests)
+tt-support-tools commit: 0922544e6c7f6126047c3fba720b0437fa32a1b8 (feat(precheck): check the width of hvtp inside nwell on sky130A)
+shuttle tag in .github/workflows/gds.yaml: ttgf26c
