@@ -25,4 +25,5 @@ All runs: LibreLane 3.0.14, gf180mcuD, 1x1 tile (346.64 x 160.72 um). A_logic ex
 | k2_fan16 | max fanout 16 | 39129 | 70.2% | 75.3% | 10.01 | 0.19 | 74 | 0 | 0 |  |
 | sens_c30 | final config at 30 ns | 40962 | 73.5% | 78.8% | 1.05 | 0.19 | 6 | 0 | 0 | still closes (+1.0 ns) |
 | sens_c20 | final config at 20 ns | 44552 | 80.0% | 85.7% | -5.09 | 0.19 | 21 | 0 | 0 | fails slow corner by 5.1 ns |
+| baseline_int4 | INT4-only baseline, final flow | 38870 | 69.8% | 74.8% | 9.52 | 0.16 | 19 | 0 | 0 | controlled baseline |
 | **FINAL** | official run in this repo | 40962 | 73.5% | 78.8% | 11.05 | 0.19 | 6 | 0 | 0 | tapeout candidate |

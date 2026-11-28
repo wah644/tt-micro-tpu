@@ -28,6 +28,7 @@ NOTES = [
     ("k2_fan16", "max fanout 16", None),
     ("sens_c30", "final config at 30 ns", "still closes (+1.0 ns)"),
     ("sens_c20", "final config at 20 ns", "fails slow corner by 5.1 ns"),
+    ("baseline_int4", "INT4-only baseline, final flow", "controlled baseline"),
 ]
 
 
