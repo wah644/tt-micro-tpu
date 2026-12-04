@@ -1,0 +1,91 @@
+rm -f results.xml
+mkdir -p sim_build/rtl
+/usr/bin/iverilog -o sim_build/rtl/sim.vvp -s tb -g2012         -I/work/test/../src -f sim_build/rtl/cmds.f  /work/test/../src/project.v /work/test/../src/tpu_host_if.v /work/test/../src/tpu_exec.v /work/test/../src/tpu_array.v /work/test/../src/tpu_pe.v /work/test/../src/tpu_brick.v /work/test/../src/tpu_psum_bank.v /work/test/tb.v
+rm -f results.xml
+COCOTB_TEST_MODULES=test COCOTB_TESTCASE=  COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog       \
+	 /usr/bin/vvp -m /opt/py_test/lib/python3.11/site-packages/cocotb/libs/libcocotbvpi_icarus.so   sim_build/rtl/sim.vvp -fst   
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/root/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/libpython3.11.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/opt/py_test/lib/python3.11/site-packages/cocotb/simulator.cpython-311-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.11.14 interpreter at /opt/py_test/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1796405468
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /opt/py_test/lib/python3.11/site-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test.test_01_reset_and_idle (1/13)
+                                                            after reset: ready, bus released, defaults; NOP/idle garbage is ignored
+   780.00ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+  4700.00ns INFO     cocotb.regression                  test.test_01_reset_and_idle passed
+  4700.00ns INFO     cocotb.regression                  running test.test_02_gemm_2x2_golden (2/13)
+                                                            2x2 GEMM golden checks C = A x W (signed INT4), incl. negative weights
+  5480.00ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+ 58080.00ns INFO     cocotb.tb                          18 GEMM cases match the golden model
+ 58080.00ns INFO     cocotb.regression                  test.test_02_gemm_2x2_golden passed
+ 58080.00ns INFO     cocotb.regression                  running test.test_03_exhaustive_products (3/13)
+                                                            every INT4 x INT4 and INT2 x INT2 product in every PE
+ 58860.00ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+497620.00ns INFO     cocotb.regression                  test.test_03_exhaustive_products passed
+497620.00ns INFO     cocotb.regression                  running test.test_04_per_pe_precision (4/13)
+                                                            all 16 per-PE precision masks + precision-field overrides; row mismatch flag
+498400.00ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+525800.00ns INFO     cocotb.regression                  test.test_04_per_pe_precision passed
+525800.00ns INFO     cocotb.regression                  running test.test_05_tile_chaining_wavefront (5/13)
+                                                            K-chaining over 2 tiles with different precisions: the PEs switch weight
+526580.00ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+529980.00ns INFO     cocotb.tb                          M=1, K-chain of 2 tiles: 6 busy cycles chained vs 10 drained
+546780.00ns INFO     cocotb.regression                  test.test_05_tile_chaining_wavefront passed
+546780.00ns INFO     cocotb.regression                  running test.test_06_partial_sum_overflow (6/13)
+                                                            accumulator overflow: saturation to +/-2^(ACCW-1) with sat_en, wrap without; sticky ovf
+547560.01ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+575680.01ns INFO     cocotb.regression                  test.test_06_partial_sum_overflow passed
+575680.01ns INFO     cocotb.regression                  running test.test_07_zero_skip_equivalence (7/13)
+                                                            zero-operand isolation never changes the numbers
+576460.01ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+599820.01ns INFO     cocotb.regression                  test.test_07_zero_skip_equivalence passed
+599820.01ns INFO     cocotb.regression                  running test.test_08_load_execute_interlocks (8/13)
+                                                            commands that would disturb a running job are refused with ERR_BUSY
+600600.01ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+604280.01ns INFO     cocotb.regression                  test.test_08_load_execute_interlocks passed
+604280.01ns INFO     cocotb.regression                  running test.test_09_malformed_commands (9/13)
+                                                            every malformed packet sets the documented error bit and has no side effect
+605060.01ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+627700.01ns INFO     cocotb.regression                  test.test_09_malformed_commands passed
+627700.01ns INFO     cocotb.regression                  running test.test_10_bus_turnaround_and_contention (10/13)
+                                                            turnaround timing, bus release, and a deliberately colliding host
+628480.01ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+632000.01ns INFO     cocotb.regression                  test.test_10_bus_turnaround_and_contention passed
+632000.01ns INFO     cocotb.regression                  running test.test_11_random_regression (11/13)
+                                                            150 randomised legal transactions with functional coverage
+632780.01ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+855540.01ns INFO     cocotb.tb                          functional coverage: mask=[0, 1, 2, 6, 7, 8, 9, 10, 11, 13, 14, 15], M=[1], T=[1, 2], acc=[0, 1], zskip=[0, 1], sat=[0, 1], pf=[0, 1, 2]
+855540.01ns INFO     cocotb.tb                          events: ovf=0, mix=95, neg=89, zero_act=101, extreme=44, gaps=132, jobs=150
+855540.01ns INFO     cocotb.regression                  test.test_11_random_regression passed
+855540.01ns INFO     cocotb.regression                  running test.test_12_abort_and_reset (12/13)
+                                                            CLEAR-abort mid-stream drains safely; reset mid-job returns to defaults
+856320.01ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+862920.01ns INFO     cocotb.regression                  test.test_12_abort_and_reset passed
+862920.01ns INFO     cocotb.regression                  running test.test_13_walking_bits (13/13)
+                                                            walking-one / walking-zero on every data bit: no bit is masked (incl. bit 7)
+863700.01ns INFO     cocotb.tb                          design parameters from DIAG: Params(mixed=1, packed=0, zskip=1, wdepth=2, accw=12, mrows=1, cntw=0, inreg=1)
+968220.01ns INFO     cocotb.regression                  test.test_13_walking_bits passed
+968220.01ns INFO     cocotb.regression                  ****************************************************************************************************
+                                                        ** TEST                                        STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ****************************************************************************************************
+                                                        ** test.test_01_reset_and_idle                  PASS        4700.00           0.03     179080.88  **
+                                                        ** test.test_02_gemm_2x2_golden                 PASS       53380.00           0.09     566223.61  **
+                                                        ** test.test_03_exhaustive_products             PASS      439540.00           0.76     580120.73  **
+                                                        ** test.test_04_per_pe_precision                PASS       28180.00           0.05     571643.49  **
+                                                        ** test.test_05_tile_chaining_wavefront         PASS       20980.00           0.04     524292.46  **
+                                                        ** test.test_06_partial_sum_overflow            PASS       28900.00           0.06     509544.40  **
+                                                        ** test.test_07_zero_skip_equivalence           PASS       24140.00           0.04     590641.25  **
+                                                        ** test.test_08_load_execute_interlocks         PASS        4460.00           0.01     576249.13  **
+                                                        ** test.test_09_malformed_commands              PASS       23420.00           0.04     605506.31  **
+                                                        ** test.test_10_bus_turnaround_and_contention   PASS        4300.00           0.01     624006.13  **
+                                                        ** test.test_11_random_regression               PASS      223540.00           0.42     531369.61  **
+                                                        ** test.test_12_abort_and_reset                 PASS        7380.00           0.01     569466.41  **
+                                                        ** test.test_13_walking_bits                    PASS      105300.00           0.19     549022.15  **
+                                                        ****************************************************************************************************
+                                                        ** TESTS=13 PASS=13 FAIL=0 SKIP=0                         968220.01           1.75     552714.35  **
+                                                        ****************************************************************************************************
+FST info: dumpfile tb.fst opened for output.
+TEST JOB rc=0

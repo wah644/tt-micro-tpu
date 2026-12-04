@@ -3,19 +3,20 @@
 Baseline (from the project brief): a homogeneous four-PE INT4 array with identical
 buffers. In this repo it is the same RTL built with `MIXED=0 ZSKIP=0`, so the
 controller, bank, host interface and flow settings are identical. Both were hardened
-with the final flow configuration (40 ns clock, density 70 %, max fanout 20).
+with the final flow configuration (40 ns clock, density 75 %, max fanout 20, clkbuf_2/4
+clock leaves, 150 um long-wire buffering, no delay cells as repair buffers).
 
 | metric | INT4 baseline | Micro-TPU (novel) | difference |
 |---|---|---|---|
 | precision | INT4 only | INT4 or INT2 per PE, per weight tile | - |
 | zero-operand isolation | no | yes | - |
-| synthesised area (LibreLane) | 31,901 um^2 | 33,516 um^2 | +5.1 % |
-| post-layout A_logic | 38,870 um^2 | 40,962 um^2 | +5.4 % |
-| Ugross / Ucore | 69.8 % / 74.8 % | 73.5 % / 78.8 % | - |
+| synthesised area (LibreLane) | 31,892 um^2 | 33,508 um^2 | +5.1 % |
+| post-layout A_logic | 38,146 um^2 | 40,477 um^2 | +6.1 % |
+| Ugross / Ucore | 68.5 % / 73.4 % | 72.7 % / 77.9 % | - |
 | flip-flops | 183 | 194 | +11 (precision tags, mismatch logic) |
-| worst setup slack @ 40 ns | +9.52 ns | +11.05 ns | both close |
-| worst hold slack | +0.16 ns | +0.19 ns | both close |
-| slow-corner slew violations | 19 | 6 | - |
+| worst setup slack @ 40 ns | +12.47 ns | +10.03 ns | both close |
+| worst hold slack | +0.15 ns | +0.13 ns | both close |
+| max-slew / max-cap violations (9 corners) | 2 / 0 | 0 / 0 | - |
 | DRC / LVS / antenna | clean | clean | - |
 | busy cycles, 2-tile chained job | 6 | 6 | same controller |
 | busy cycles, drained (2 jobs) | 10 | 10 | chaining saves 40 % in both |

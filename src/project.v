@@ -49,10 +49,13 @@ module tt_um_wah644_micro_tpu #(
     localparam CW   = (CNTW > 0) ? CNTW : 1;
 
     // ---------------- reset synchroniser (async assert, sync release) ----
+    // ena is 1 whenever the design is selected (Tiny Tapeout), so shifting it
+    // in costs nothing functionally: the design simply stays in reset while it
+    // is not enabled, and the ena pin drives a real gate (antenna-safe).
     reg [1:0] rst_sync;
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) rst_sync <= 2'b00;
-        else        rst_sync <= {rst_sync[0], 1'b1};
+        else        rst_sync <= {rst_sync[0], ena};
     end
     wire rst_ni = rst_sync[1];
 
@@ -157,7 +160,5 @@ module tt_um_wah644_micro_tpu #(
     assign uio_out = uio_d;
     assign uio_oe  = oe_d;
 
-    // ena is always 1 when the design is powered (Tiny Tapeout guidance)
-    wire _unused = &{ena, 1'b0};
 
 endmodule

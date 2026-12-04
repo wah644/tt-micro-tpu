@@ -4,94 +4,7 @@ report_checks -path_delay max (Setup)
 ============================================================================
 ======================= min_ss_125C_3v00 Corner ===================================
 
-Startpoint: _2277_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _2300_ (rising edge-triggered flip-flop clocked by clk)
-Path Group: clk
-Path Type: max
-
-Fanout         Cap        Slew       Delay        Time   Description
----------------------------------------------------------------------------------------------
-                                  0.000000    0.000000   clock clk (rise edge)
-                                  0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784373    0.005704    1.432764 ^ clkbuf_4_11_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    16    0.078449    0.553715    0.987224    2.419988 ^ clkbuf_4_11_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_11_0_clk (net)
-                      0.553716    0.001187    2.421176 ^ _2277_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
-     8    0.082006    1.846533    3.509188    5.930364 ^ _2277_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
-                                                         _0000_ (net)
-                      1.846533    0.000941    5.931304 ^ _1568_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.048318    0.785869    1.829542    7.760847 v _1568_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         _0933_ (net)
-                      0.785869    0.000759    7.761605 v _1588_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.026604    0.709937    1.553127    9.314733 ^ _1588_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         _0953_ (net)
-                      0.709938    0.000971    9.315703 ^ _1590_/A3 (gf180mcu_fd_sc_mcu7t5v0__and3_2)
-     5    0.035802    0.946237    1.456237   10.771940 ^ _1590_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_2)
-                                                         _0955_ (net)
-                      0.946238    0.001199   10.773139 ^ _1595_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.013226    1.718754    1.728957   12.502096 ^ _1595_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-                                                         _0960_ (net)
-                      1.718754    0.000109   12.502205 ^ _1596_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
-     2    0.011822    1.690748    1.541618   14.043822 ^ _1596_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
-                                                         _0961_ (net)
-                      1.690748    0.000125   14.043948 ^ _1604_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
-     3    0.021748    0.563281    3.645229   17.689177 v _1604_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
-                                                         _0969_ (net)
-                      0.563281    0.000284   17.689461 v _1609_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
-     2    0.016172    1.256151    3.113419   20.802879 v _1609_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
-                                                         _0974_ (net)
-                      1.256151    0.000316   20.803196 v _1610_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     1    0.019657    1.194641    1.209481   22.012676 ^ _1610_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0975_ (net)
-                      1.194641    0.000455   22.013132 ^ _1633_/B (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
-     3    0.025939    0.935084    0.714135   22.727266 v _1633_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
-                                                         _0997_ (net)
-                      0.935084    0.000652   22.727919 v _1671_/A2 (gf180mcu_fd_sc_mcu7t5v0__aoi221_2)
-     2    0.011262    2.204374    1.572410   24.300327 ^ _1671_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_2)
-                                                         _1033_ (net)
-                      2.204374    0.000130   24.300457 ^ _1672_/A3 (gf180mcu_fd_sc_mcu7t5v0__or3_1)
-     2    0.009041    0.595647    1.168708   25.469166 ^ _1672_/Z (gf180mcu_fd_sc_mcu7t5v0__or3_1)
-                                                         _1034_ (net)
-                      0.595647    0.000099   25.469265 ^ _1675_/A2 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
-     2    0.017003    0.904254    1.225343   26.694609 ^ _1675_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
-                                                         _1036_ (net)
-                      0.904254    0.000457   26.695065 ^ _1684_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     1    0.008994    0.515022    0.498973   27.194038 v _1684_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-                                                         _1045_ (net)
-                      0.515022    0.000178   27.194216 v _1690_/B (gf180mcu_fd_sc_mcu7t5v0__aoi211_2)
-     1    0.026464    2.797949    2.184732   29.378948 ^ _1690_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi211_2)
-                                                         _0029_ (net)
-                      2.797949    0.001565   29.380512 ^ _2300_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                             29.380512   data arrival time
-
-                                 40.000000   40.000000   clock clk (rise edge)
-                                  0.000000   40.000000   clock source latency
-     1    0.047291    0.594474    0.284789   40.284790 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000   40.284790 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.006359   41.291149 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784364    0.003638   41.294788 ^ clkbuf_4_3_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    12    0.073842    0.532131    0.877627   42.172413 ^ clkbuf_4_3_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_3_0_clk (net)
-                      0.532131    0.000451   42.172867 ^ _2300_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                 -0.250000   41.922863   clock uncertainty
-                                  0.135910   42.058773   clock reconvergence pessimism
-                                 -0.928658   41.130116   library setup time
-                                             41.130116   data required time
----------------------------------------------------------------------------------------------
-                                             41.130116   data required time
-                                            -29.380512   data arrival time
----------------------------------------------------------------------------------------------
-                                             11.749602   slack (MET)
-
-
-Startpoint: _2277_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2276_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2299_ (rising edge-triggered flip-flop clocked by clk)
 Path Group: clk
 Path Type: max
@@ -100,83 +13,179 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
                                                          clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                      0.592811    0.000000    0.313684 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.962641    1.276325 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
                                                          clknet_0_clk (net)
-                      0.784373    0.005704    1.432764 ^ clkbuf_4_11_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    16    0.078449    0.553715    0.987224    2.419988 ^ clkbuf_4_11_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
+                      0.559785    0.002938    1.279263 ^ clkbuf_4_11_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    17    0.078560    0.945445    1.219845    2.499108 ^ clkbuf_4_11_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
                                                          clknet_4_11_0_clk (net)
-                      0.553716    0.001187    2.421176 ^ _2277_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
-     8    0.082006    1.846533    3.509188    5.930364 ^ _2277_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+                      0.945452    0.001586    2.500694 ^ _2276_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+     8    0.083336    1.873180    3.620171    6.120864 ^ _2276_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
                                                          _0000_ (net)
-                      1.846533    0.000941    5.931304 ^ _1568_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.048318    0.785869    1.829542    7.760847 v _1568_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                      1.873180    0.001388    6.122252 ^ _1567_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.048241    0.785138    1.829484    7.951736 v _1567_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
                                                          _0933_ (net)
-                      0.785869    0.000759    7.761605 v _1588_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.026604    0.574444    1.410014    9.171619 v _1588_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                      0.785141    0.001018    7.952754 v _1587_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.023657    0.546667    1.381240    9.333994 v _1587_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
                                                          _0953_ (net)
-                      0.574444    0.000971    9.172590 v _1590_/A3 (gf180mcu_fd_sc_mcu7t5v0__and3_2)
-     5    0.035802    0.569286    1.288908   10.461497 v _1590_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_2)
+                      0.546667    0.001001    9.334995 v _1589_/A3 (gf180mcu_fd_sc_mcu7t5v0__and3_2)
+     5    0.035376    0.565294    1.275192   10.610187 v _1589_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_2)
                                                          _0955_ (net)
-                      0.569286    0.001198   10.462696 v _1595_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.013226    0.837559    1.720005   12.182700 v _1595_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                      0.565294    0.000689   10.610876 v _1594_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.013574    0.847137    1.726320   12.337195 v _1594_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
                                                          _0960_ (net)
-                      0.837559    0.000109   12.182810 v _1596_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
-     2    0.011822    0.967150    1.338146   13.520955 v _1596_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                      0.847137    0.000133   12.337329 v _1595_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+     2    0.011578    0.965444    1.335502   13.672831 v _1595_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
                                                          _0961_ (net)
-                      0.967150    0.000125   13.521081 v _1604_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
-     3    0.021748    0.680697    4.074743   17.595823 ^ _1604_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
+                      0.965444    0.000111   13.672941 v _1603_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
+     3    0.019336    0.635330    4.041238   17.714180 ^ _1603_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
                                                          _0969_ (net)
-                      0.680697    0.000284   17.596107 ^ _1609_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
-     2    0.016172    2.133126    3.502748   21.098856 ^ _1609_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+                      0.635330    0.000211   17.714390 ^ _1608_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+     2    0.013234    1.850549    3.412803   21.127193 ^ _1608_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
                                                          _0974_ (net)
-                      2.133126    0.000316   21.099173 ^ _1610_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     1    0.019657    1.084674    0.890569   21.989742 v _1610_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                      1.850549    0.000192   21.127384 ^ _1609_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     1    0.018106    1.002824    0.821728   21.949114 v _1609_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
                                                          _0975_ (net)
-                      1.084674    0.000455   21.990196 v _1633_/B (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
-     3    0.025939    1.856758    1.020267   23.010464 ^ _1633_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+                      1.002824    0.000391   21.949505 v _1632_/B (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+     2    0.017159    1.550740    0.923388   22.872892 ^ _1632_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
                                                          _0997_ (net)
-                      1.856758    0.000652   23.011116 ^ _1671_/A2 (gf180mcu_fd_sc_mcu7t5v0__aoi221_2)
-     2    0.011262    0.969199    0.594611   23.605726 v _1671_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_2)
+                      1.550740    0.000357   22.873249 ^ load_slew36/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+     2    0.027830    0.720916    1.208399   24.081648 ^ load_slew36/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+                                                         net36 (net)
+                      0.720916    0.000576   24.082224 ^ _1670_/A2 (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+     2    0.013726    0.892776    0.428461   24.510683 v _1670_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
                                                          _1033_ (net)
-                      0.969199    0.000130   23.605856 v _1672_/A3 (gf180mcu_fd_sc_mcu7t5v0__or3_1)
-     2    0.009041    0.741841    2.441542   26.047398 v _1672_/Z (gf180mcu_fd_sc_mcu7t5v0__or3_1)
+                      0.892776    0.000345   24.511028 v _1671_/A3 (gf180mcu_fd_sc_mcu7t5v0__or3_1)
+     2    0.008292    0.718887    2.403279   26.914309 v _1671_/Z (gf180mcu_fd_sc_mcu7t5v0__or3_1)
                                                          _1034_ (net)
-                      0.741841    0.000099   26.047497 v _1675_/A2 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
-     2    0.017003    0.541620    1.192833   27.240330 v _1675_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                      0.718887    0.000073   26.914381 v _1674_/A2 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+     2    0.013304    0.484823    1.125263   28.039644 v _1674_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
                                                          _1036_ (net)
-                      0.541620    0.000382   27.240711 v _1685_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     1    0.007820    0.605170    1.600755   28.841467 v _1685_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                      0.484823    0.000123   28.039766 v _1683_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+     1    0.008957    1.132123    0.838515   28.878283 ^ _1683_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                         _1045_ (net)
+                      1.132123    0.000094   28.878376 ^ _1689_/B (gf180mcu_fd_sc_mcu7t5v0__aoi211_2)
+     1    0.018388    0.947199    0.776996   29.655373 v _1689_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi211_2)
+                                                         _0029_ (net)
+                      0.947199    0.000814   29.656185 v wire19/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
+     1    0.017032    0.714561    1.090463   30.746649 v wire19/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
+                                                         net19 (net)
+                      0.714561    0.000792   30.747440 v _2299_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             30.747440   data arrival time
+
+                                 40.000000   40.000000   clock clk (rise edge)
+                                  0.000000   40.000000   clock source latency
+     1    0.047121    0.592806    0.283809   40.283810 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000   40.283810 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.870962   41.154770 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559781    0.001506   41.156277 ^ clkbuf_4_6_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    14    0.085314    1.014620    1.143818   42.300095 ^ clkbuf_4_6_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_6_0_clk (net)
+                      1.014625    0.001201   42.301296 ^ _2299_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.250000   42.051296   clock uncertainty
+                                  0.121555   42.172852   clock reconvergence pessimism
+                                 -0.790842   41.382011   library setup time
+                                             41.382011   data required time
+---------------------------------------------------------------------------------------------
+                                             41.382011   data required time
+                                            -30.747440   data arrival time
+---------------------------------------------------------------------------------------------
+                                             10.634569   slack (MET)
+
+
+Startpoint: _2276_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2298_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000    0.313684 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.962641    1.276325 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559785    0.002938    1.279263 ^ clkbuf_4_11_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    17    0.078560    0.945445    1.219845    2.499108 ^ clkbuf_4_11_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_11_0_clk (net)
+                      0.945452    0.001586    2.500694 ^ _2276_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+     8    0.083336    1.873180    3.620171    6.120864 ^ _2276_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+                                                         _0000_ (net)
+                      1.873180    0.001388    6.122252 ^ _1567_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.048241    0.785138    1.829484    7.951736 v _1567_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                                                         _0933_ (net)
+                      0.785141    0.001018    7.952754 v _1587_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.023657    0.546667    1.381240    9.333994 v _1587_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                                                         _0953_ (net)
+                      0.546667    0.001001    9.334995 v _1589_/A3 (gf180mcu_fd_sc_mcu7t5v0__and3_2)
+     5    0.035376    0.565294    1.275192   10.610187 v _1589_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_2)
+                                                         _0955_ (net)
+                      0.565294    0.000689   10.610876 v _1594_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.013574    0.847137    1.726320   12.337195 v _1594_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0960_ (net)
+                      0.847137    0.000133   12.337329 v _1595_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+     2    0.011578    0.965444    1.335502   13.672831 v _1595_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                                                         _0961_ (net)
+                      0.965444    0.000111   13.672941 v _1603_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
+     3    0.019336    0.635330    4.041238   17.714180 ^ _1603_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
+                                                         _0969_ (net)
+                      0.635330    0.000211   17.714390 ^ _1608_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+     2    0.013234    1.850549    3.412803   21.127193 ^ _1608_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+                                                         _0974_ (net)
+                      1.850549    0.000192   21.127384 ^ _1609_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     1    0.018106    1.002824    0.821728   21.949114 v _1609_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _0975_ (net)
+                      1.002824    0.000391   21.949505 v _1632_/B (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+     2    0.017159    1.550740    0.923388   22.872892 ^ _1632_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+                                                         _0997_ (net)
+                      1.550740    0.000357   22.873249 ^ load_slew36/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+     2    0.027830    0.720916    1.208399   24.081648 ^ load_slew36/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+                                                         net36 (net)
+                      0.720916    0.000576   24.082224 ^ _1670_/A2 (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+     2    0.013726    0.892776    0.428461   24.510683 v _1670_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+                                                         _1033_ (net)
+                      0.892776    0.000345   24.511028 v _1671_/A3 (gf180mcu_fd_sc_mcu7t5v0__or3_1)
+     2    0.008292    0.718887    2.403279   26.914309 v _1671_/Z (gf180mcu_fd_sc_mcu7t5v0__or3_1)
+                                                         _1034_ (net)
+                      0.718887    0.000073   26.914381 v _1674_/A2 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+     2    0.013304    0.484823    1.125263   28.039644 v _1674_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                         _1036_ (net)
+                      0.484823    0.000130   28.039774 v _1684_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     1    0.005489    0.550134    1.536002   29.575775 v _1684_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
                                                          _0028_ (net)
-                      0.605170    0.000307   28.841774 v _2299_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                             28.841774   data arrival time
+                      0.550134    0.000123   29.575897 v _2298_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             29.575897   data arrival time
 
                                  40.000000   40.000000   clock clk (rise edge)
                                   0.000000   40.000000   clock source latency
-     1    0.047291    0.594474    0.284789   40.284790 ^ clk (in)
+     1    0.047121    0.592806    0.283809   40.283810 ^ clk (in)
                                                          clk (net)
-                      0.594480    0.000000   40.284790 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.006359   41.291149 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                      0.592811    0.000000   40.283810 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.870962   41.154770 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
                                                          clknet_0_clk (net)
-                      0.784383    0.006615   41.297764 ^ clkbuf_4_14_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    14    0.078684    0.554804    0.893959   42.191723 ^ clkbuf_4_14_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
+                      0.559786    0.002856   41.157627 ^ clkbuf_4_14_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    11    0.071161    0.869641    1.059391   42.217018 ^ clkbuf_4_14_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
                                                          clknet_4_14_0_clk (net)
-                      0.554807    0.002164   42.193886 ^ _2299_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                 -0.250000   41.943886   clock uncertainty
-                                  0.135910   42.079796   clock reconvergence pessimism
-                                 -0.858925   41.220871   library setup time
-                                             41.220871   data required time
+                      0.869648    0.001318   42.218338 ^ _2298_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.250000   41.968334   clock uncertainty
+                                  0.121555   42.089893   clock reconvergence pessimism
+                                 -0.769460   41.320431   library setup time
+                                             41.320431   data required time
 ---------------------------------------------------------------------------------------------
-                                             41.220871   data required time
-                                            -28.841774   data arrival time
+                                             41.320431   data required time
+                                            -29.575897   data arrival time
 ---------------------------------------------------------------------------------------------
-                                             12.379095   slack (MET)
+                                             11.744533   slack (MET)
 
 
-Startpoint: _2338_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _2323_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2276_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2296_ (rising edge-triggered flip-flop clocked by clk)
 Path Group: clk
 Path Type: max
 
@@ -184,89 +193,266 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
                                                          clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                      0.592811    0.000000    0.313684 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.962641    1.276325 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
                                                          clknet_0_clk (net)
-                      0.784368    0.004933    1.431993 ^ clkbuf_4_8_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    11    0.073786    0.531989    0.970185    2.402178 ^ clkbuf_4_8_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
+                      0.559785    0.002938    1.279263 ^ clkbuf_4_11_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    17    0.078560    0.945445    1.219845    2.499108 ^ clkbuf_4_11_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_11_0_clk (net)
+                      0.945452    0.001586    2.500694 ^ _2276_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+     8    0.083336    1.873180    3.620171    6.120864 ^ _2276_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+                                                         _0000_ (net)
+                      1.873180    0.001388    6.122252 ^ _1567_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.048241    0.785138    1.829484    7.951736 v _1567_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                                                         _0933_ (net)
+                      0.785141    0.001018    7.952754 v _1587_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.023657    0.546667    1.381240    9.333994 v _1587_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                                                         _0953_ (net)
+                      0.546667    0.001001    9.334995 v _1589_/A3 (gf180mcu_fd_sc_mcu7t5v0__and3_2)
+     5    0.035376    0.565294    1.275192   10.610187 v _1589_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_2)
+                                                         _0955_ (net)
+                      0.565294    0.000689   10.610876 v _1594_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.013574    0.847137    1.726320   12.337195 v _1594_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0960_ (net)
+                      0.847137    0.000133   12.337329 v _1595_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+     2    0.011578    0.965444    1.335502   13.672831 v _1595_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                                                         _0961_ (net)
+                      0.965444    0.000111   13.672941 v _1603_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
+     3    0.019336    0.635330    4.041238   17.714180 ^ _1603_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
+                                                         _0969_ (net)
+                      0.635330    0.000211   17.714390 ^ _1608_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+     2    0.013234    1.850549    3.412803   21.127193 ^ _1608_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+                                                         _0974_ (net)
+                      1.850549    0.000192   21.127384 ^ _1609_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     1    0.018106    1.002824    0.821728   21.949114 v _1609_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _0975_ (net)
+                      1.002824    0.000391   21.949505 v _1632_/B (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+     2    0.017159    1.550740    0.923388   22.872892 ^ _1632_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+                                                         _0997_ (net)
+                      1.550740    0.000357   22.873249 ^ load_slew36/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+     2    0.027830    0.720916    1.208399   24.081648 ^ load_slew36/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+                                                         net36 (net)
+                      0.720916    0.000396   24.082045 ^ _1633_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     1    0.007669    0.538321    0.440791   24.522835 v _1633_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _0998_ (net)
+                      0.538321    0.000178   24.523012 v _1650_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     1    0.008443    0.648155    0.625327   25.148338 ^ _1650_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _1014_ (net)
+                      0.648155    0.000174   25.148514 ^ _1651_/A3 (gf180mcu_fd_sc_mcu7t5v0__xor3_1)
+     1    0.023214    2.539503    2.207735   27.356247 ^ _1651_/Z (gf180mcu_fd_sc_mcu7t5v0__xor3_1)
+                                                         _0026_ (net)
+                      2.539503    0.001117   27.357365 ^ wire25/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
+     1    0.023773    1.144561    1.380480   28.737844 ^ wire25/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
+                                                         net25 (net)
+                      1.144561    0.001130   28.738976 ^ _2296_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             28.738976   data arrival time
+
+                                 40.000000   40.000000   clock clk (rise edge)
+                                  0.000000   40.000000   clock source latency
+     1    0.047121    0.592806    0.283809   40.283810 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000   40.283810 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.870962   41.154770 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559784    0.002487   41.157257 ^ clkbuf_4_0_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     9    0.077696    0.936664    1.098634   42.255894 ^ clkbuf_4_0_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_0_0_clk (net)
+                      0.936664    0.000586   42.256477 ^ _2296_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.250000   42.006477   clock uncertainty
+                                  0.121555   42.128033   clock reconvergence pessimism
+                                 -0.753367   41.374668   library setup time
+                                             41.374668   data required time
+---------------------------------------------------------------------------------------------
+                                             41.374668   data required time
+                                            -28.738976   data arrival time
+---------------------------------------------------------------------------------------------
+                                             12.635692   slack (MET)
+
+
+Startpoint: _2338_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2313_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000    0.313684 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.962641    1.276325 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559780    0.001534    1.277859 ^ clkbuf_4_8_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    11    0.067055    0.827869    1.144115    2.421974 ^ clkbuf_4_8_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
                                                          clknet_4_8_0_clk (net)
-                      0.531991    0.001551    2.403729 ^ _2338_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_4)
-     7    0.094090    1.108757    3.103238    5.506968 ^ _2338_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_4)
-                                                         u_array.f1_tag[0] (net)
-                      1.108757    0.001100    5.508068 ^ load_slew55/I (gf180mcu_fd_sc_mcu7t5v0__buf_4)
-     7    0.080367    0.951891    1.061212    6.569279 ^ load_slew55/Z (gf180mcu_fd_sc_mcu7t5v0__buf_4)
-                                                         net55 (net)
-                      0.951982    0.005415    6.574694 ^ _1329_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.047152    0.773963    1.771958    8.346652 v _1329_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         _0709_ (net)
-                      0.773963    0.000688    8.347340 v _1330_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.028779    1.617145    1.288918    9.636258 ^ _1330_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0710_ (net)
-                      1.617145    0.000294    9.636552 ^ _1333_/B (gf180mcu_fd_sc_mcu7t5v0__oai21_2)
-     5    0.038558    1.152777    0.994231   10.630783 v _1333_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_2)
-                                                         _0713_ (net)
-                      1.152777    0.000843   10.631626 v _1334_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     5    0.032931    1.815133    1.546074   12.177700 ^ _1334_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                      0.827870    0.001301    2.423275 ^ _2338_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+     2    0.024072    1.230739    3.465895    5.889170 ^ _2338_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                         f1_vld (net)
+                      1.230739    0.000580    5.889750 ^ fanout63/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+     3    0.026950    1.290020    1.355431    7.245182 ^ fanout63/Z (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+                                                         net63 (net)
+                      1.290020    0.000474    7.245656 ^ max_length67/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+     4    0.033629    0.833283    1.250527    8.496182 ^ max_length67/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+                                                         net67 (net)
+                      0.833284    0.001394    8.497577 ^ load_slew64/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+     6    0.030577    1.441332    1.389867    9.887444 ^ load_slew64/Z (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+                                                         net64 (net)
+                      1.441332    0.000163    9.887608 ^ _1417_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+     4    0.020687    1.093253    1.483173   11.370780 ^ _1417_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                         _0791_ (net)
+                      1.093253    0.000427   11.371207 ^ _1477_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     5    0.035342    1.541986    1.220753   12.591961 v _1477_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _0850_ (net)
+                      1.541986    0.000353   12.592314 v _1482_/A1 (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+     2    0.011996    1.107041    3.336731   15.929046 v _1482_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+                                                         _0855_ (net)
+                      1.107041    0.000211   15.929256 v _1484_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.015205    0.933329    1.893691   17.822947 v _1484_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0857_ (net)
+                      0.933329    0.000247   17.823195 v _1487_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.016065    1.062434    1.859863   19.683058 v _1487_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0860_ (net)
+                      1.062434    0.000208   19.683266 v _1488_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+     2    0.012827    1.056632    1.445365   21.128630 v _1488_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                                                         _0861_ (net)
+                      1.056632    0.000115   21.128746 v _1490_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     3    0.017801    1.084830    1.922789   23.051535 v _1490_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0863_ (net)
+                      1.084830    0.000131   23.051666 v _1492_/A2 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+     1    0.005423    0.878185    0.842636   23.894302 ^ _1492_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                         _0865_ (net)
+                      0.878185    0.000057   23.894360 ^ _1512_/A2 (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+     2    0.014744    0.849142    0.760977   24.655336 v _1512_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                         _0884_ (net)
+                      0.849142    0.000382   24.655718 v _1514_/A2 (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+     2    0.015290    1.872016    1.433650   26.089367 ^ _1514_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                         _0885_ (net)
+                      1.872016    0.000261   26.089628 ^ _1533_/A1 (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+     2    0.015017    1.090280    0.866395   26.956024 v _1533_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                         _0903_ (net)
+                      1.090280    0.000172   26.956196 v _1543_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     1    0.003216    0.569395    1.621528   28.577724 v _1543_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0021_ (net)
+                      0.569395    0.000036   28.577759 v _2313_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             28.577759   data arrival time
+
+                                 40.000000   40.000000   clock clk (rise edge)
+                                  0.000000   40.000000   clock source latency
+     1    0.047121    0.592806    0.283809   40.283810 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000   40.283810 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.870962   41.154770 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559784    0.002487   41.157257 ^ clkbuf_4_0_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     9    0.077696    0.936664    1.098634   42.255894 ^ clkbuf_4_0_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_0_0_clk (net)
+                      0.936670    0.001272   42.257164 ^ _2313_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.250000   42.007164   clock uncertainty
+                                  0.121555   42.128719   clock reconvergence pessimism
+                                 -0.760649   41.368069   library setup time
+                                             41.368069   data required time
+---------------------------------------------------------------------------------------------
+                                             41.368069   data required time
+                                            -28.577759   data arrival time
+---------------------------------------------------------------------------------------------
+                                             12.790310   slack (MET)
+
+
+Startpoint: _2338_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2322_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000    0.313684 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.962641    1.276325 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559780    0.001534    1.277859 ^ clkbuf_4_8_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    11    0.067055    0.827869    1.144115    2.421974 ^ clkbuf_4_8_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_8_0_clk (net)
+                      0.827870    0.001301    2.423275 ^ _2338_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+     2    0.024072    1.230739    3.465895    5.889170 ^ _2338_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                         f1_vld (net)
+                      1.230739    0.000580    5.889750 ^ fanout63/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+     3    0.026950    1.290020    1.355431    7.245182 ^ fanout63/Z (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+                                                         net63 (net)
+                      1.290020    0.001142    7.246324 ^ wire66/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+     5    0.039572    1.821550    1.687254    8.933578 ^ wire66/Z (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+                                                         net66 (net)
+                      1.821550    0.001340    8.934918 ^ load_slew65/I (gf180mcu_fd_sc_mcu7t5v0__buf_2)
+     6    0.026663    0.681510    0.992784    9.927702 ^ load_slew65/Z (gf180mcu_fd_sc_mcu7t5v0__buf_2)
+                                                         net65 (net)
+                      0.681510    0.000146    9.927847 ^ _1324_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+     4    0.025139    1.278090    1.475510   11.403358 ^ _1324_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                         _0705_ (net)
+                      1.278090    0.000517   11.403874 ^ _1333_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     5    0.028938    1.341769    1.117142   12.521016 v _1333_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
                                                          _0714_ (net)
-                      1.815133    0.000528   12.178228 ^ _1349_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
-     2    0.019063    0.552634    3.825511   16.003738 v _1349_/Z (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
+                      1.341769    0.000606   12.521623 v _1348_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
+     2    0.019532    0.558343    3.596687   16.118309 v _1348_/Z (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
                                                          _0729_ (net)
-                      0.552634    0.000147   16.003887 v _1354_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.013258    0.851933    1.657366   17.661253 v _1354_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                      0.558343    0.000149   16.118458 v _1353_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.011323    0.784508    1.618822   17.737280 v _1353_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
                                                          _0734_ (net)
-                      0.851933    0.000115   17.661367 v _1374_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.016510    0.977092    1.826022   19.487391 v _1374_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                      0.784508    0.000117   17.737398 v _1373_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.014594    0.896033    1.767189   19.504587 v _1373_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
                                                          _0754_ (net)
-                      0.977092    0.000181   19.487572 v _1376_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.014383    1.037051    1.832261   21.319832 v _1376_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                      0.896033    0.000163   19.504751 v _1375_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.014036    0.955044    1.796597   21.301348 v _1375_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
                                                          _0756_ (net)
-                      1.037051    0.000263   21.320095 v _1379_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.014009    0.939041    1.846548   23.166643 v _1379_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                      0.955044    0.000146   21.301493 v _1378_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.014008    0.959415    1.817236   23.118729 v _1378_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
                                                          _0759_ (net)
-                      0.939041    0.000203   23.166845 v _1384_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.016778    1.049606    0.951452   24.118298 ^ _1384_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                      0.959415    0.000169   23.118898 v _1383_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     2    0.014484    0.973099    0.893156   24.012053 ^ _1383_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
                                                          _0764_ (net)
-                      1.049606    0.000453   24.118750 ^ _1386_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     1    0.005677    0.719073    0.431829   24.550579 v _1386_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                      0.973099    0.000240   24.012293 ^ _1385_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+     1    0.005350    0.664195    0.410797   24.423090 v _1385_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
                                                          _0766_ (net)
-                      0.719073    0.000119   24.550697 v _1388_/B (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
-     2    0.015112    1.856650    1.518028   26.068727 ^ _1388_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                      0.664195    0.000062   24.423153 v _1387_/B (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+     2    0.015576    1.896969    1.530090   25.953241 ^ _1387_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
                                                          _0767_ (net)
-                      1.856650    0.000183   26.068909 ^ _1403_/A1 (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
-     2    0.014574    1.089823    0.851717   26.920626 v _1403_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                      1.896969    0.000263   25.953505 ^ _1402_/A1 (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+     2    0.013790    1.051850    0.831573   26.785078 v _1402_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
                                                          _0781_ (net)
-                      1.089823    0.000229   26.920856 v _1412_/A1 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
-     1    0.004352    0.786382    1.361212   28.282066 v _1412_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                      1.051850    0.000279   26.785357 v _1411_/A1 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+     1    0.004114    0.694400    1.340778   28.126135 v _1411_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
                                                          u_array.pe01.prod[6] (net)
-                      0.786382    0.000053   28.282120 v _2323_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                             28.282120   data arrival time
+                      0.694400    0.000048   28.126183 v _2322_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             28.126183   data arrival time
 
                                  40.000000   40.000000   clock clk (rise edge)
                                   0.000000   40.000000   clock source latency
-     1    0.047291    0.594474    0.284789   40.284790 ^ clk (in)
+     1    0.047121    0.592806    0.283809   40.283810 ^ clk (in)
                                                          clk (net)
-                      0.594480    0.000000   40.284790 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.006359   41.291149 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                      0.592811    0.000000   40.283810 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.870962   41.154770 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
                                                          clknet_0_clk (net)
-                      0.784383    0.006601   41.297749 ^ clkbuf_4_15_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    17    0.085255    0.585524    0.915961   42.213711 ^ clkbuf_4_15_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
+                      0.559786    0.002863   41.157635 ^ clkbuf_4_15_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    15    0.076069    0.919159    1.087553   42.245190 ^ clkbuf_4_15_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
                                                          clknet_4_15_0_clk (net)
-                      0.585537    0.001485   42.215195 ^ _2323_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                 -0.250000   41.965195   clock uncertainty
-                                  0.135910   42.101105   clock reconvergence pessimism
-                                 -0.911979   41.189125   library setup time
-                                             41.189125   data required time
+                      0.919201    0.003308   42.248497 ^ _2322_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.250000   41.998493   clock uncertainty
+                                  0.121555   42.120052   clock reconvergence pessimism
+                                 -0.805841   41.314209   library setup time
+                                             41.314209   data required time
 ---------------------------------------------------------------------------------------------
-                                             41.189125   data required time
-                                            -28.282120   data arrival time
+                                             41.314209   data required time
+                                            -28.126183   data arrival time
 ---------------------------------------------------------------------------------------------
-                                             12.907005   slack (MET)
+                                             13.188027   slack (MET)
 
 
-Startpoint: _2338_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _2324_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2290_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2335_ (rising edge-triggered flip-flop clocked by clk)
 Path Group: clk
 Path Type: max
 
@@ -274,439 +460,85 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
                                                          clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                      0.592811    0.000000    0.313684 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.962641    1.276325 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
                                                          clknet_0_clk (net)
-                      0.784368    0.004933    1.431993 ^ clkbuf_4_8_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    11    0.073786    0.531989    0.970185    2.402178 ^ clkbuf_4_8_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_8_0_clk (net)
-                      0.531991    0.001551    2.403729 ^ _2338_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_4)
-     7    0.094090    1.108757    3.103238    5.506968 ^ _2338_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_4)
-                                                         u_array.f1_tag[0] (net)
-                      1.108757    0.001100    5.508068 ^ load_slew55/I (gf180mcu_fd_sc_mcu7t5v0__buf_4)
-     7    0.080367    0.951891    1.061212    6.569279 ^ load_slew55/Z (gf180mcu_fd_sc_mcu7t5v0__buf_4)
+                      0.559780    0.001499    1.277824 ^ clkbuf_4_9_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    14    0.075752    0.916704    1.201355    2.479179 ^ clkbuf_4_9_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_9_0_clk (net)
+                      0.916708    0.001082    2.480261 ^ _2290_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+    10    0.098004    2.180063    3.803023    6.283284 ^ _2290_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+                                                         u_array.f0_tag[0] (net)
+                      2.180063    0.000752    6.284036 ^ _1234_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.039705    0.984677    1.509037    7.793073 ^ _1234_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                                                         u_array.pe00.prec (net)
+                      0.984681    0.001224    7.794297 ^ _1242_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     2    0.028994    1.236276    1.046304    8.840601 v _1242_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _0629_ (net)
+                      1.236276    0.000337    8.840937 v _1245_/B (gf180mcu_fd_sc_mcu7t5v0__oai21_4)
+     1    0.007752    0.757069    0.886748    9.727686 ^ _1245_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_4)
+                                                         _0632_ (net)
+                      0.757069    0.000174    9.727859 ^ wire55/I (gf180mcu_fd_sc_mcu7t5v0__buf_2)
+     8    0.059047    1.350795    1.295806   11.023665 ^ wire55/Z (gf180mcu_fd_sc_mcu7t5v0__buf_2)
                                                          net55 (net)
-                      0.951982    0.005415    6.574694 ^ _1329_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.047152    0.773963    1.771958    8.346652 v _1329_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         _0709_ (net)
-                      0.773963    0.000688    8.347340 v _1330_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.028779    1.617145    1.288918    9.636258 ^ _1330_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0710_ (net)
-                      1.617145    0.000294    9.636552 ^ _1333_/B (gf180mcu_fd_sc_mcu7t5v0__oai21_2)
-     5    0.038558    1.152777    0.994231   10.630783 v _1333_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_2)
-                                                         _0713_ (net)
-                      1.152777    0.000843   10.631626 v _1334_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     5    0.032931    1.815133    1.546074   12.177700 ^ _1334_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0714_ (net)
-                      1.815133    0.000528   12.178228 ^ _1349_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
-     2    0.019063    0.552634    3.825511   16.003738 v _1349_/Z (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
-                                                         _0729_ (net)
-                      0.552634    0.000147   16.003887 v _1354_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.013258    0.851933    1.657366   17.661253 v _1354_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-                                                         _0734_ (net)
-                      0.851933    0.000115   17.661367 v _1374_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.016510    0.977092    1.826022   19.487391 v _1374_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-                                                         _0754_ (net)
-                      0.977092    0.000181   19.487572 v _1376_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.014383    1.037051    1.832261   21.319832 v _1376_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-                                                         _0756_ (net)
-                      1.037051    0.000263   21.320095 v _1379_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.014009    0.939041    1.846548   23.166643 v _1379_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-                                                         _0759_ (net)
-                      0.939041    0.000203   23.166845 v _1384_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.016778    1.049606    0.951452   24.118298 ^ _1384_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0764_ (net)
-                      1.049606    0.000453   24.118750 ^ _1386_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     1    0.005677    0.719073    0.431829   24.550579 v _1386_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-                                                         _0766_ (net)
-                      0.719073    0.000119   24.550697 v _1388_/B (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
-     2    0.015112    1.856650    1.518028   26.068727 ^ _1388_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
-                                                         _0767_ (net)
-                      1.856650    0.000183   26.068909 ^ _1403_/A1 (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
-     2    0.014574    1.089823    0.851717   26.920626 v _1403_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
-                                                         _0781_ (net)
-                      1.089823    0.000224   26.920851 v _1411_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     1    0.008760    1.117530    1.026946   27.947796 ^ _1411_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-                                                         u_array.pe01.prod[7] (net)
-                      1.117530    0.000313   27.948109 ^ _2324_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                             27.948109   data arrival time
-
-                                 40.000000   40.000000   clock clk (rise edge)
-                                  0.000000   40.000000   clock source latency
-     1    0.047291    0.594474    0.284789   40.284790 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000   40.284790 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.006359   41.291149 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784383    0.006615   41.297764 ^ clkbuf_4_14_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    14    0.078684    0.554804    0.893959   42.191723 ^ clkbuf_4_14_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_14_0_clk (net)
-                      0.554804    0.000160   42.191883 ^ _2324_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                 -0.250000   41.941883   clock uncertainty
-                                  0.135910   42.077793   clock reconvergence pessimism
-                                 -0.842115   41.235676   library setup time
-                                             41.235676   data required time
----------------------------------------------------------------------------------------------
-                                             41.235676   data required time
-                                            -27.948109   data arrival time
----------------------------------------------------------------------------------------------
-                                             13.287569   slack (MET)
-
-
-Startpoint: _2291_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _2336_ (rising edge-triggered flip-flop clocked by clk)
-Path Group: clk
-Path Type: max
-
-Fanout         Cap        Slew       Delay        Time   Description
----------------------------------------------------------------------------------------------
-                                  0.000000    0.000000   clock clk (rise edge)
-                                  0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784361    0.003240    1.430300 ^ clkbuf_4_9_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    12    0.074770    0.536561    0.973733    2.404033 ^ clkbuf_4_9_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_9_0_clk (net)
-                      0.536562    0.001125    2.405158 ^ _2291_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
-    10    0.095025    2.118045    3.672092    6.077250 ^ _2291_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
-                                                         u_array.f0_tag[0] (net)
-                      2.118045    0.001188    6.078439 ^ _1235_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.035151    0.655906    1.711504    7.789943 v _1235_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         u_array.pe00.prec (net)
-                      0.655906    0.000933    7.790876 v _1243_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.026912    1.527721    1.138164    8.929041 ^ _1243_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0629_ (net)
-                      1.527721    0.000526    8.929566 ^ _1246_/B (gf180mcu_fd_sc_mcu7t5v0__oai21_4)
-     1    0.008904    0.616784    0.488487    9.418054 v _1246_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_4)
-                                                         _0632_ (net)
-                      0.616784    0.000229    9.418283 v wire46/I (gf180mcu_fd_sc_mcu7t5v0__buf_2)
-     8    0.057658    0.714684    1.138091   10.556374 v wire46/Z (gf180mcu_fd_sc_mcu7t5v0__buf_2)
-                                                         net46 (net)
-                      0.714691    0.001321   10.557694 v _1285_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.028778    1.569527    1.212029   11.769723 ^ _1285_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0671_ (net)
-                      1.569527    0.000552   11.770275 ^ _1287_/A1 (gf180mcu_fd_sc_mcu7t5v0__xnor2_2)
-     2    0.028045    0.593834    1.974196   13.744471 v _1287_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_2)
-                                                         _0673_ (net)
-                      0.593834    0.000465   13.744936 v _1304_/A3 (gf180mcu_fd_sc_mcu7t5v0__oai32_4)
-     1    0.006194    2.009547    1.738806   15.483743 ^ _1304_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai32_4)
-                                                         _0689_ (net)
-                      2.009547    0.000144   15.483887 ^ wire38/I (gf180mcu_fd_sc_mcu7t5v0__dlyb_1)
-     2    0.015482    0.872118    3.360867   18.844753 ^ wire38/Z (gf180mcu_fd_sc_mcu7t5v0__dlyb_1)
-                                                         net38 (net)
-                      0.872118    0.000382   18.845137 ^ _1305_/A2 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
-     2    0.011528    0.715290    1.110184   19.955320 ^ _1305_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
-                                                         _0690_ (net)
-                      0.715290    0.000105   19.955425 ^ _1307_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     1    0.009480    0.662348    0.476076   20.431501 v _1307_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-                                                         _0692_ (net)
-                      0.662348    0.000204   20.431705 v _1308_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.014919    0.911848    1.729349   22.161055 v _1308_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-                                                         _0693_ (net)
-                      0.911848    0.000162   22.161215 v _1309_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     1    0.006902    0.644139    0.708768   22.869984 ^ _1309_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0694_ (net)
-                      0.644139    0.000153   22.870136 ^ _1319_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
-     2    0.024271    0.606410    3.811160   26.681295 v _1319_/Z (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
-                                                         _0703_ (net)
-                      0.606410    0.000862   26.682158 v _1321_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
-     1    0.003216    0.589535    1.033301   27.715460 v _1321_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                      1.350802    0.001837   11.025502 ^ _1266_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     2    0.014038    0.799763    0.673872   11.699374 v _1266_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _0653_ (net)
+                      0.799763    0.000114   11.699488 v _1267_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.012741    0.884516    1.734989   13.434477 v _1267_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0654_ (net)
+                      0.884516    0.000107   13.434584 v _1269_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.014731    0.894604    1.805427   15.240010 v _1269_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0656_ (net)
+                      0.894604    0.000226   15.240236 v _1270_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.013185    0.868533    1.778268   17.018505 v _1270_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0657_ (net)
+                      0.868533    0.000142   17.018646 v _1272_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.014995    0.917606    1.804565   18.823212 v _1272_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0659_ (net)
+                      0.917606    0.000126   18.823338 v _1274_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.014947    0.997623    1.821174   20.644512 v _1274_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0661_ (net)
+                      0.997623    0.000160   20.644672 v _1276_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.011194    0.803361    1.773241   22.417913 v _1276_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0663_ (net)
+                      0.803361    0.000082   22.417995 v _1280_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+     2    0.024731    0.687752    1.277590   23.695585 v _1280_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                         _0667_ (net)
+                      0.687752    0.000552   23.696136 v _1310_/B2 (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+     2    0.017065    1.992548    1.895884   25.592022 ^ _1310_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+                                                         _0696_ (net)
+                      1.992548    0.000467   25.592489 ^ _1311_/A2 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+     2    0.014921    0.967260    0.903276   26.495764 v _1311_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                         _0697_ (net)
+                      0.967260    0.000346   26.496111 v _1320_/A1 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+     1    0.003256    0.784242    1.286757   27.782867 v _1320_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
                                                          u_array.pe00.prod[6] (net)
-                      0.589535    0.000034   27.715492 v _2336_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                             27.715492   data arrival time
+                      0.784242    0.000036   27.782904 v _2335_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             27.782904   data arrival time
 
                                  40.000000   40.000000   clock clk (rise edge)
                                   0.000000   40.000000   clock source latency
-     1    0.047291    0.594474    0.284789   40.284790 ^ clk (in)
+     1    0.047121    0.592806    0.283809   40.283810 ^ clk (in)
                                                          clk (net)
-                      0.594480    0.000000   40.284790 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.006359   41.291149 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                      0.592811    0.000000   40.283810 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.870962   41.154770 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
                                                          clknet_0_clk (net)
-                      0.784369    0.004512   41.295662 ^ clkbuf_4_0_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    13    0.074730    0.536362    0.880831   42.176495 ^ clkbuf_4_0_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_0_0_clk (net)
-                      0.536364    0.001762   42.178253 ^ _2336_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                 -0.250000   41.928253   clock uncertainty
-                                  0.135910   42.064163   clock reconvergence pessimism
-                                 -0.857921   41.206242   library setup time
-                                             41.206242   data required time
+                      0.559781    0.001801   41.156574 ^ clkbuf_4_2_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    16    0.068890    0.846247    1.045535   42.202106 ^ clkbuf_4_2_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_2_0_clk (net)
+                      0.846250    0.002018   42.204124 ^ _2335_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.250000   41.954124   clock uncertainty
+                                  0.121555   42.075680   clock reconvergence pessimism
+                                 -0.852050   41.223629   library setup time
+                                             41.223629   data required time
 ---------------------------------------------------------------------------------------------
-                                             41.206242   data required time
-                                            -27.715492   data arrival time
+                                             41.223629   data required time
+                                            -27.782904   data arrival time
 ---------------------------------------------------------------------------------------------
-                                             13.490750   slack (MET)
-
-
-Startpoint: _2291_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _2337_ (rising edge-triggered flip-flop clocked by clk)
-Path Group: clk
-Path Type: max
-
-Fanout         Cap        Slew       Delay        Time   Description
----------------------------------------------------------------------------------------------
-                                  0.000000    0.000000   clock clk (rise edge)
-                                  0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784361    0.003240    1.430300 ^ clkbuf_4_9_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    12    0.074770    0.536561    0.973733    2.404033 ^ clkbuf_4_9_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_9_0_clk (net)
-                      0.536562    0.001125    2.405158 ^ _2291_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
-    10    0.095025    2.118045    3.672092    6.077250 ^ _2291_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
-                                                         u_array.f0_tag[0] (net)
-                      2.118045    0.001188    6.078439 ^ _1235_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.035151    0.655906    1.711504    7.789943 v _1235_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         u_array.pe00.prec (net)
-                      0.655906    0.000933    7.790876 v _1243_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.026912    1.527721    1.138164    8.929041 ^ _1243_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0629_ (net)
-                      1.527721    0.000526    8.929566 ^ _1246_/B (gf180mcu_fd_sc_mcu7t5v0__oai21_4)
-     1    0.008904    0.616784    0.488487    9.418054 v _1246_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_4)
-                                                         _0632_ (net)
-                      0.616784    0.000229    9.418283 v wire46/I (gf180mcu_fd_sc_mcu7t5v0__buf_2)
-     8    0.057658    0.714684    1.138091   10.556374 v wire46/Z (gf180mcu_fd_sc_mcu7t5v0__buf_2)
-                                                         net46 (net)
-                      0.714691    0.001321   10.557694 v _1285_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.028778    1.569527    1.212029   11.769723 ^ _1285_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0671_ (net)
-                      1.569527    0.000552   11.770275 ^ _1287_/A1 (gf180mcu_fd_sc_mcu7t5v0__xnor2_2)
-     2    0.028045    0.593834    1.974196   13.744471 v _1287_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_2)
-                                                         _0673_ (net)
-                      0.593834    0.000465   13.744936 v _1304_/A3 (gf180mcu_fd_sc_mcu7t5v0__oai32_4)
-     1    0.006194    2.009547    1.738806   15.483743 ^ _1304_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai32_4)
-                                                         _0689_ (net)
-                      2.009547    0.000144   15.483887 ^ wire38/I (gf180mcu_fd_sc_mcu7t5v0__dlyb_1)
-     2    0.015482    0.872118    3.360867   18.844753 ^ wire38/Z (gf180mcu_fd_sc_mcu7t5v0__dlyb_1)
-                                                         net38 (net)
-                      0.872118    0.000382   18.845137 ^ _1305_/A2 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
-     2    0.011528    0.715290    1.110184   19.955320 ^ _1305_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
-                                                         _0690_ (net)
-                      0.715290    0.000105   19.955425 ^ _1307_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     1    0.009480    0.662348    0.476076   20.431501 v _1307_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-                                                         _0692_ (net)
-                      0.662348    0.000204   20.431705 v _1308_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-     2    0.014919    0.911848    1.729349   22.161055 v _1308_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
-                                                         _0693_ (net)
-                      0.911848    0.000162   22.161215 v _1309_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     1    0.006902    0.644139    0.708768   22.869984 ^ _1309_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0694_ (net)
-                      0.644139    0.000153   22.870136 ^ _1319_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
-     2    0.024271    0.606410    3.811160   26.681295 v _1319_/Z (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
-                                                         _0703_ (net)
-                      0.606410    0.000822   26.682119 v _1320_/A2 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     1    0.003908    0.756735    0.662849   27.344969 ^ _1320_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-                                                         u_array.pe00.prod[7] (net)
-                      0.756735    0.000078   27.345047 ^ _2337_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                             27.345047   data arrival time
-
-                                 40.000000   40.000000   clock clk (rise edge)
-                                  0.000000   40.000000   clock source latency
-     1    0.047291    0.594474    0.284789   40.284790 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000   40.284790 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.006359   41.291149 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784369    0.004512   41.295662 ^ clkbuf_4_0_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    13    0.074730    0.536362    0.880831   42.176495 ^ clkbuf_4_0_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_0_0_clk (net)
-                      0.536364    0.001769   42.178261 ^ _2337_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                 -0.250000   41.928261   clock uncertainty
-                                  0.135910   42.064171   clock reconvergence pessimism
-                                 -0.794048   41.270123   library setup time
-                                             41.270123   data required time
----------------------------------------------------------------------------------------------
-                                             41.270123   data required time
-                                            -27.345047   data arrival time
----------------------------------------------------------------------------------------------
-                                             13.925075   slack (MET)
-
-
-Startpoint: _2254_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _2148_ (rising edge-triggered flip-flop clocked by clk)
-Path Group: clk
-Path Type: max
-
-Fanout         Cap        Slew       Delay        Time   Description
----------------------------------------------------------------------------------------------
-                                  0.000000    0.000000   clock clk (rise edge)
-                                  0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784383    0.007293    1.434353 ^ clkbuf_4_15_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    17    0.085255    0.585524    1.012378    2.446731 ^ clkbuf_4_15_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_15_0_clk (net)
-                      0.585536    0.001525    2.448256 ^ _2254_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_2)
-     8    0.082914    1.919323    4.025484    6.473740 ^ _2254_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_2)
-                                                         g_inreg.ui_r[7] (net)
-                      1.919337    0.003023    6.476763 ^ _1062_/I (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
-     3    0.020986    1.162971    1.045529    7.522292 v _1062_/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
-                                                         _0460_ (net)
-                      1.162971    0.000391    7.522683 v _1127_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     1    0.008576    0.720264    0.778908    8.301591 ^ _1127_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0525_ (net)
-                      0.720264    0.000217    8.301807 ^ _1129_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
-     2    0.025819    1.703619    1.227503    9.529310 v _1129_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
-                                                         _0527_ (net)
-                      1.703619    0.000592    9.529902 v _1132_/A2 (gf180mcu_fd_sc_mcu7t5v0__nor3_4)
-     3    0.039512    1.879896    1.698842   11.228744 ^ _1132_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor3_4)
-                                                         _0530_ (net)
-                      1.879896    0.001001   11.229745 ^ _1139_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.010687    0.858089    0.698049   11.927794 v _1139_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0537_ (net)
-                      0.858089    0.000129   11.927922 v _1148_/A2 (gf180mcu_fd_sc_mcu7t5v0__or3_1)
-     5    0.038511    1.397050    3.041244   14.969166 v _1148_/Z (gf180mcu_fd_sc_mcu7t5v0__or3_1)
-                                                         _0546_ (net)
-                      1.397050    0.000329   14.969495 v _1150_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_2)
-     6    0.046251    1.343184    1.352440   16.321934 ^ _1150_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_2)
-                                                         _0548_ (net)
-                      1.343184    0.000842   16.322777 ^ _1167_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.008997    0.691883    0.588635   16.911411 v _1167_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0564_ (net)
-                      0.691883    0.000064   16.911476 v _1169_/A2 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     2    0.022748    2.321694    1.676108   18.587584 ^ _1169_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-                                                         _0566_ (net)
-                      2.321694    0.000552   18.588137 ^ _1710_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.045840    0.761109    1.821331   20.409466 v _1710_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         _0131_ (net)
-                      0.761109    0.000833   20.410299 v _1775_/A4 (gf180mcu_fd_sc_mcu7t5v0__nor4_4)
-     3    0.022507    2.054793    1.910266   22.320566 ^ _1775_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor4_4)
-                                                         _0184_ (net)
-                      2.054793    0.000377   22.320942 ^ max_cap27/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-     2    0.024790    1.183795    1.370170   23.691113 ^ max_cap27/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-                                                         net27 (net)
-                      1.183795    0.001018   23.692129 ^ max_cap24/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-     2    0.020567    1.004434    1.178197   24.870327 ^ max_cap24/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-                                                         net24 (net)
-                      1.004434    0.000533   24.870859 ^ max_cap23/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-     2    0.022892    1.136959    1.208736   26.079596 ^ max_cap23/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-                                                         net23 (net)
-                      1.136959    0.000263   26.079859 ^ _1776_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     1    0.002907    0.290335    1.265773   27.345633 v _1776_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         _0032_ (net)
-                      0.290335    0.000030   27.345663 v _2148_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                             27.345663   data arrival time
-
-                                 40.000000   40.000000   clock clk (rise edge)
-                                  0.000000   40.000000   clock source latency
-     1    0.047291    0.594474    0.284789   40.284790 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000   40.284790 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.006359   41.291149 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784368    0.004462   41.295612 ^ clkbuf_4_8_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    11    0.073786    0.531989    0.877787   42.173397 ^ clkbuf_4_8_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_8_0_clk (net)
-                      0.531991    0.001428   42.174828 ^ _2148_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                 -0.250000   41.924828   clock uncertainty
-                                  0.135910   42.060734   clock reconvergence pessimism
-                                 -0.780160   41.280575   library setup time
-                                             41.280575   data required time
----------------------------------------------------------------------------------------------
-                                             41.280575   data required time
-                                            -27.345663   data arrival time
----------------------------------------------------------------------------------------------
-                                             13.934911   slack (MET)
-
-
-Startpoint: _2254_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _2149_ (rising edge-triggered flip-flop clocked by clk)
-Path Group: clk
-Path Type: max
-
-Fanout         Cap        Slew       Delay        Time   Description
----------------------------------------------------------------------------------------------
-                                  0.000000    0.000000   clock clk (rise edge)
-                                  0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784383    0.007293    1.434353 ^ clkbuf_4_15_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    17    0.085255    0.585524    1.012378    2.446731 ^ clkbuf_4_15_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_15_0_clk (net)
-                      0.585536    0.001525    2.448256 ^ _2254_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_2)
-     8    0.082914    1.919323    4.025484    6.473740 ^ _2254_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_2)
-                                                         g_inreg.ui_r[7] (net)
-                      1.919337    0.003023    6.476763 ^ _1062_/I (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
-     3    0.020986    1.162971    1.045529    7.522292 v _1062_/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
-                                                         _0460_ (net)
-                      1.162971    0.000391    7.522683 v _1127_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     1    0.008576    0.720264    0.778908    8.301591 ^ _1127_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0525_ (net)
-                      0.720264    0.000217    8.301807 ^ _1129_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
-     2    0.025819    1.703619    1.227503    9.529310 v _1129_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand3_1)
-                                                         _0527_ (net)
-                      1.703619    0.000592    9.529902 v _1132_/A2 (gf180mcu_fd_sc_mcu7t5v0__nor3_4)
-     3    0.039512    1.879896    1.698842   11.228744 ^ _1132_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor3_4)
-                                                         _0530_ (net)
-                      1.879896    0.001001   11.229745 ^ _1139_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.010687    0.858089    0.698049   11.927794 v _1139_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0537_ (net)
-                      0.858089    0.000129   11.927922 v _1148_/A2 (gf180mcu_fd_sc_mcu7t5v0__or3_1)
-     5    0.038511    1.397050    3.041244   14.969166 v _1148_/Z (gf180mcu_fd_sc_mcu7t5v0__or3_1)
-                                                         _0546_ (net)
-                      1.397050    0.000329   14.969495 v _1150_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_2)
-     6    0.046251    1.343184    1.352440   16.321934 ^ _1150_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_2)
-                                                         _0548_ (net)
-                      1.343184    0.000842   16.322777 ^ _1167_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-     2    0.008997    0.691883    0.588635   16.911411 v _1167_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
-                                                         _0564_ (net)
-                      0.691883    0.000064   16.911476 v _1169_/A2 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-     2    0.022748    2.321694    1.676108   18.587584 ^ _1169_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
-                                                         _0566_ (net)
-                      2.321694    0.000552   18.588137 ^ _1710_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     4    0.045840    0.761109    1.821331   20.409466 v _1710_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         _0131_ (net)
-                      0.761109    0.000833   20.410299 v _1775_/A4 (gf180mcu_fd_sc_mcu7t5v0__nor4_4)
-     3    0.022507    2.054793    1.910266   22.320566 ^ _1775_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor4_4)
-                                                         _0184_ (net)
-                      2.054793    0.000377   22.320942 ^ max_cap27/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-     2    0.024790    1.183795    1.370170   23.691113 ^ max_cap27/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-                                                         net27 (net)
-                      1.183795    0.001018   23.692129 ^ max_cap24/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-     2    0.020567    1.004434    1.178197   24.870327 ^ max_cap24/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-                                                         net24 (net)
-                      1.004434    0.000533   24.870859 ^ max_cap23/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-     2    0.022892    1.136959    1.208736   26.079596 ^ max_cap23/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_1)
-                                                         net23 (net)
-                      1.136959    0.000345   26.079941 ^ _1777_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-     1    0.002788    0.288081    1.263452   27.343391 v _1777_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
-                                                         _0033_ (net)
-                      0.288081    0.000028   27.343420 v _2149_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                             27.343420   data arrival time
-
-                                 40.000000   40.000000   clock clk (rise edge)
-                                  0.000000   40.000000   clock source latency
-     1    0.047291    0.594474    0.284789   40.284790 ^ clk (in)
-                                                         clk (net)
-                      0.594480    0.000000   40.284790 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.006359   41.291149 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-                                                         clknet_0_clk (net)
-                      0.784368    0.004462   41.295612 ^ clkbuf_4_8_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    11    0.073786    0.531989    0.877787   42.173397 ^ clkbuf_4_8_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                                                         clknet_4_8_0_clk (net)
-                      0.531991    0.001418   42.174816 ^ _2149_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
-                                 -0.250000   41.924816   clock uncertainty
-                                  0.135910   42.060722   clock reconvergence pessimism
-                                 -0.779628   41.281094   library setup time
-                                             41.281094   data required time
----------------------------------------------------------------------------------------------
-                                             41.281094   data required time
-                                            -27.343420   data arrival time
----------------------------------------------------------------------------------------------
-                                             13.937675   slack (MET)
+                                             13.440726   slack (MET)
 
 
 Startpoint: _2338_ (rising edge-triggered flip-flop clocked by clk)
@@ -718,11 +550,180 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                                   0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock source latency
-     1    0.047291    0.594474    0.314767    0.314767 ^ clk (in)
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
                                                          clk (net)
-                      0.594480    0.000000    0.314767 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
-    16    0.246790    0.784356    1.112293    1.427060 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                      0.592811    0.000000    0.313684 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.962641    1.276325 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
                                                          clknet_0_clk (net)
-                      0.784368    0.004933    1.431993 ^ clkbuf_4_8_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-    11    0.073786    0.531989    0.970185    2.402178 ^ clkbuf_4_8_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_8)
-                           
+                      0.559780    0.001534    1.277859 ^ clkbuf_4_8_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    11    0.067055    0.827869    1.144115    2.421974 ^ clkbuf_4_8_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_8_0_clk (net)
+                      0.827870    0.001301    2.423275 ^ _2338_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+     2    0.024072    1.230739    3.465895    5.889170 ^ _2338_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                         f1_vld (net)
+                      1.230739    0.000580    5.889750 ^ fanout63/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+     3    0.026950    1.290020    1.355431    7.245182 ^ fanout63/Z (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+                                                         net63 (net)
+                      1.290020    0.000474    7.245656 ^ max_length67/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+     4    0.033629    0.833283    1.250527    8.496182 ^ max_length67/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+                                                         net67 (net)
+                      0.833284    0.001394    8.497577 ^ load_slew64/I (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+     6    0.030577    1.441332    1.389867    9.887444 ^ load_slew64/Z (gf180mcu_fd_sc_mcu7t5v0__buf_1)
+                                                         net64 (net)
+                      1.441332    0.000163    9.887608 ^ _1417_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+     4    0.020687    1.093253    1.483173   11.370780 ^ _1417_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                         _0791_ (net)
+                      1.093253    0.000427   11.371207 ^ _1477_/A1 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     5    0.035342    1.541986    1.220753   12.591961 v _1477_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _0850_ (net)
+                      1.541986    0.000353   12.592314 v _1482_/A1 (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+     2    0.011996    1.107041    3.336731   15.929046 v _1482_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+                                                         _0855_ (net)
+                      1.107041    0.000211   15.929256 v _1484_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.015205    0.933329    1.893691   17.822947 v _1484_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0857_ (net)
+                      0.933329    0.000247   17.823195 v _1487_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.016065    1.062434    1.859863   19.683058 v _1487_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0860_ (net)
+                      1.062434    0.000208   19.683266 v _1488_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+     2    0.012827    1.056632    1.445365   21.128630 v _1488_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                                                         _0861_ (net)
+                      1.056632    0.000115   21.128746 v _1490_/A2 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     3    0.017801    1.084830    1.922789   23.051535 v _1490_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0863_ (net)
+                      1.084830    0.000131   23.051666 v _1492_/A2 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+     1    0.005423    0.878185    0.842636   23.894302 ^ _1492_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                         _0865_ (net)
+                      0.878185    0.000057   23.894360 ^ _1512_/A2 (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+     2    0.014744    0.849142    0.760977   24.655336 v _1512_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                         _0884_ (net)
+                      0.849142    0.000382   24.655718 v _1514_/A2 (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+     2    0.015290    1.872016    1.433650   26.089367 ^ _1514_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+                                                         _0885_ (net)
+                      1.872016    0.000261   26.089628 ^ _1533_/A1 (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+     2    0.015017    1.090280    0.866395   26.956024 v _1533_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                         _0903_ (net)
+                      1.090280    0.000220   26.956244 v _1547_/A1 (gf180mcu_fd_sc_mcu7t5v0__aoi211_1)
+     1    0.002661    1.336475    0.941633   27.897877 ^ _1547_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi211_1)
+                                                         _0022_ (net)
+                      1.336475    0.000027   27.897903 ^ _2314_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             27.897903   data arrival time
+
+                                 40.000000   40.000000   clock clk (rise edge)
+                                  0.000000   40.000000   clock source latency
+     1    0.047121    0.592806    0.283809   40.283810 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000   40.283810 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.870962   41.154770 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559784    0.002487   41.157257 ^ clkbuf_4_0_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     9    0.077696    0.936664    1.098634   42.255894 ^ clkbuf_4_0_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_0_0_clk (net)
+                      0.936670    0.001290   42.257183 ^ _2314_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.250000   42.007179   clock uncertainty
+                                  0.121555   42.128738   clock reconvergence pessimism
+                                 -0.772092   41.356644   library setup time
+                                             41.356644   data required time
+---------------------------------------------------------------------------------------------
+                                             41.356644   data required time
+                                            -27.897903   data arrival time
+---------------------------------------------------------------------------------------------
+                                             13.458740   slack (MET)
+
+
+Startpoint: _2276_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2297_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000    0.313684 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.962641    1.276325 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559785    0.002938    1.279263 ^ clkbuf_4_11_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    17    0.078560    0.945445    1.219845    2.499108 ^ clkbuf_4_11_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_11_0_clk (net)
+                      0.945452    0.001586    2.500694 ^ _2276_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+     8    0.083336    1.873180    3.620171    6.120864 ^ _2276_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+                                                         _0000_ (net)
+                      1.873180    0.001388    6.122252 ^ _1567_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.048241    0.785138    1.829484    7.951736 v _1567_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                                                         _0933_ (net)
+                      0.785141    0.001018    7.952754 v _1587_/S (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+     4    0.023657    0.546667    1.381240    9.333994 v _1587_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+                                                         _0953_ (net)
+                      0.546667    0.001001    9.334995 v _1589_/A3 (gf180mcu_fd_sc_mcu7t5v0__and3_2)
+     5    0.035376    0.565294    1.275192   10.610187 v _1589_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_2)
+                                                         _0955_ (net)
+                      0.565294    0.000689   10.610876 v _1594_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+     2    0.013574    0.847137    1.726320   12.337195 v _1594_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_1)
+                                                         _0960_ (net)
+                      0.847137    0.000133   12.337329 v _1595_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+     2    0.011578    0.965444    1.335502   13.672831 v _1595_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor2_1)
+                                                         _0961_ (net)
+                      0.965444    0.000111   13.672941 v _1603_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
+     3    0.019336    0.635330    4.041238   17.714180 ^ _1603_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_2)
+                                                         _0969_ (net)
+                      0.635330    0.000211   17.714390 ^ _1608_/A2 (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+     2    0.013234    1.850549    3.412803   21.127193 ^ _1608_/ZN (gf180mcu_fd_sc_mcu7t5v0__xnor3_1)
+                                                         _0974_ (net)
+                      1.850549    0.000192   21.127384 ^ _1609_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+     1    0.018106    1.002824    0.821728   21.949114 v _1609_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_1)
+                                                         _0975_ (net)
+                      1.002824    0.000391   21.949505 v _1632_/B (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+     2    0.017159    1.550740    0.923388   22.872892 ^ _1632_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+                                                         _0997_ (net)
+                      1.550740    0.000357   22.873249 ^ load_slew36/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+     2    0.027830    0.720916    1.208399   24.081648 ^ load_slew36/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_2)
+                                                         net36 (net)
+                      0.720916    0.000576   24.082224 ^ _1670_/A2 (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+     2    0.013726    0.892776    0.428461   24.510683 v _1670_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+                                                         _1033_ (net)
+                      0.892776    0.000345   24.511028 v _1671_/A3 (gf180mcu_fd_sc_mcu7t5v0__or3_1)
+     2    0.008292    0.718887    2.403279   26.914309 v _1671_/Z (gf180mcu_fd_sc_mcu7t5v0__or3_1)
+                                                         _1034_ (net)
+                      0.718887    0.000107   26.914415 v _1673_/A1 (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+     1    0.008607    0.377294    0.977160   27.891575 v _1673_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_1)
+                                                         _0027_ (net)
+                      0.377294    0.000290   27.891865 v _2297_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                             27.891865   data arrival time
+
+                                 40.000000   40.000000   clock clk (rise edge)
+                                  0.000000   40.000000   clock source latency
+     1    0.047121    0.592806    0.283809   40.283810 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000   40.283810 ^ clkbuf_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+    16    0.157562    0.559779    0.870962   41.154770 ^ clkbuf_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.559785    0.002657   41.157429 ^ clkbuf_4_11_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    17    0.078560    0.945445    1.103668   42.261097 ^ clkbuf_4_11_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_4_11_0_clk (net)
+                      0.945453    0.001474   42.262573 ^ _2297_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.250000   42.012569   clock uncertainty
+                                  0.238010   42.250580   clock reconvergence pessimism
+                                 -0.706077   41.544502   library setup time
+                                             41.544502   data required time
+---------------------------------------------------------------------------------------------
+                                             41.544502   data required time
+                                            -27.891865   data arrival time
+---------------------------------------------------------------------------------------------
+                                             13.652640   slack (MET)
+
+
+Startpoint: _2338_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2312_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.047121    0.592806    0.313684    0.313684 ^ clk (in)
+                                                         clk (net)
+                      0.592811    0.000000    0.31

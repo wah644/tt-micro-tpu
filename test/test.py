@@ -502,6 +502,20 @@ async def test_12_abort_and_reset(dut):
     m.reset()
     assert h.status() == ST_READY
     await check(h, m, "after mid-job reset")
+    # deselecting the design (ena=0) holds it in reset, like rst_n
+    for t in range(T):
+        await load(h, m, t, [2, 2, 2, 2])
+    await h.send(OP_EXE, [hdr, ab(6, 6)], last=False)
+    await h.idle(2)
+    assert h.status() & ST_BUSY
+    dut.ena.value = 0
+    await h.idle(3)
+    dut.ena.value = 1
+    dut.ui_in.value = 0
+    await h.idle(4)
+    m.reset()
+    assert h.status() == ST_READY, f"ena=0 must reset the design, status {h.status():#04x}"
+    await check(h, m, "after ena=0")
 
 
 @cocotb.test()

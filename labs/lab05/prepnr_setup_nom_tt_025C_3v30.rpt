@@ -4,7 +4,36 @@ report_checks -path_delay max (Setup)
 ============================================================================
 ======================= nom_tt_025C_3v30 Corner ===================================
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2185_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.150000    0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                         rst_ni (net)
+                     15.746354    0.000000   10.640693 ^ _2185_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                             10.640693   data arrival time
+
+                      0.150000   40.000000   40.000000   clock clk (rise edge)
+                                  0.000000   40.000000   clock network delay (ideal)
+                                 -0.250000   39.750000   clock uncertainty
+                                  0.000000   39.750000   clock reconvergence pessimism
+                                             39.750000 ^ _2185_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                 -5.841300   33.908699   library recovery time
+                                             33.908699   data required time
+---------------------------------------------------------------------------------------------
+                                             33.908699   data required time
+                                            -10.640693   data arrival time
+---------------------------------------------------------------------------------------------
+                                             23.268005   slack (MET)
+
+
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2186_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -13,8 +42,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2186_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -33,7 +62,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2187_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -42,8 +71,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2187_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -62,7 +91,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2188_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -71,8 +100,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2188_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -91,7 +120,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2189_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -100,8 +129,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2189_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -120,7 +149,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2190_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -129,8 +158,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2190_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -149,7 +178,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2191_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -158,8 +187,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2191_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -178,7 +207,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2192_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -187,8 +216,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2192_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -207,7 +236,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2193_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -216,8 +245,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2193_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -236,7 +265,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2194_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -245,8 +274,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2194_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -265,7 +294,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2195_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -274,8 +303,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2195_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -294,7 +323,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2196_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -303,8 +332,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2196_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -323,7 +352,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2197_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -332,8 +361,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2197_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -352,7 +381,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2198_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -361,8 +390,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2198_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -381,7 +410,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2199_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -390,8 +419,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2199_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -410,7 +439,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2200_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -419,8 +448,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2200_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -439,7 +468,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2201_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -448,8 +477,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2201_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -468,7 +497,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2202_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -477,8 +506,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2202_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -497,7 +526,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2203_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -506,8 +535,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2203_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -526,7 +555,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2204_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -535,8 +564,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2204_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -555,7 +584,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2205_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -564,8 +593,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2205_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -584,7 +613,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2206_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -593,8 +622,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2206_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -613,7 +642,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2207_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -622,8 +651,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2207_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -642,7 +671,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2208_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -651,8 +680,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2208_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -671,7 +700,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2209_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -680,8 +709,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2209_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -700,7 +729,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2210_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -709,8 +738,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2210_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -729,7 +758,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2211_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -738,8 +767,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2211_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -758,7 +787,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2212_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -767,8 +796,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2212_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -787,7 +816,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2213_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -796,8 +825,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2213_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -816,7 +845,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2214_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -825,8 +854,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2214_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -845,7 +874,7 @@ Fanout         Cap        Slew       Delay        Time   Description
                                              23.268005   slack (MET)
 
 
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _2263_ (rising edge-triggered flip-flop clocked by clk)
 Endpoint: _2215_ (recovery check against rising-edge clock clk)
 Path Group: asynchronous
 Path Type: max
@@ -854,8 +883,8 @@ Fanout         Cap        Slew       Delay        Time   Description
 ---------------------------------------------------------------------------------------------
                       0.150000    0.000000    0.000000   clock clk (rise edge)
                                   0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                      0.150000    0.000000    0.000000 ^ _2263_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    93    0.658717   15.746354   10.640693   10.640693 ^ _2263_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                                          rst_ni (net)
                      15.746354    0.000000   10.640693 ^ _2215_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
                                              10.640693   data arrival time
@@ -863,33 +892,4 @@ Fanout         Cap        Slew       Delay        Time   Description
                       0.150000   40.000000   40.000000   clock clk (rise edge)
                                   0.000000   40.000000   clock network delay (ideal)
                                  -0.250000   39.750000   clock uncertainty
-                                  0.000000   39.750000   clock reconvergence pessimism
-                                             39.750000 ^ _2215_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-                                 -5.841300   33.908699   library recovery time
-                                             33.908699   data required time
----------------------------------------------------------------------------------------------
-                                             33.908699   data required time
-                                            -10.640693   data arrival time
----------------------------------------------------------------------------------------------
-                                             23.268005   slack (MET)
-
-
-Startpoint: _2264_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _2216_ (recovery check against rising-edge clock clk)
-Path Group: asynchronous
-Path Type: max
-
-Fanout         Cap        Slew       Delay        Time   Description
----------------------------------------------------------------------------------------------
-                      0.150000    0.000000    0.000000   clock clk (rise edge)
-                                  0.000000    0.000000   clock network delay (ideal)
-                      0.150000    0.000000    0.000000 ^ _2264_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-    93    0.658717   15.746354   10.640693   10.640693 ^ _2264_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-                                                         rst_ni (net)
-                     15.746354    0.000000   10.640693 ^ _2216_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
-                                             10.640693   data arrival time
-
-                      0.150000   40.000000   40.000000   clock clk (rise edge)
-                                  0.000000   40.000000   clock network delay (ideal)
-                                 -0.250000   39.750000   clock uncertainty
-                             ... (truncated to the first 60 kB; full file in runs/wokwi)
+                             

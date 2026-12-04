@@ -2,6 +2,7 @@
 
 | Check | Result |
 |-----------|--------|
+| Magic LEF read | ✅ |
 | KLayout pin label overlapping drawing | ✅ |
 | KLayout zero area | ✅ |
 | KLayout Checks | ✅ |

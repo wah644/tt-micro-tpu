@@ -16,12 +16,12 @@ Reading design constraints file at '/nix/store/f8bhalkl3s4vjwd7g271xz92bra8yrm5-
 ########## IR report #################
 Net              : VPWR
 Corner           : nom_tt_025C_3v30
-Total power      : 2.71e-03 W
+Total power      : 2.61e-03 W
 Supply voltage   : 3.30e+00 V
 Worstcase voltage: 3.30e+00 V
 Average voltage  : 3.30e+00 V
-Average IR drop  : 2.08e-05 V
-Worstcase IR drop: 5.17e-05 V
+Average IR drop  : 2.00e-05 V
+Worstcase IR drop: 4.65e-05 V
 Percentage drop  : 0.00 %
 ######################################
 + analyze_power_grid -net VGND -voltage_file /Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/58-openroad-irdropreport/net-VGND.csv
@@ -29,12 +29,12 @@ Percentage drop  : 0.00 %
 ########## IR report #################
 Net              : VGND
 Corner           : nom_tt_025C_3v30
-Total power      : 2.71e-03 W
+Total power      : 2.61e-03 W
 Supply voltage   : 0.00e+00 V
-Worstcase voltage: 5.36e-05 V
-Average voltage  : 2.07e-05 V
-Average IR drop  : 2.07e-05 V
-Worstcase IR drop: 5.36e-05 V
+Worstcase voltage: 4.43e-05 V
+Average voltage  : 1.97e-05 V
+Average IR drop  : 1.97e-05 V
+Worstcase IR drop: 4.43e-05 V
 Percentage drop  : 0.00 %
 ######################################
 %OL_END_REPORT

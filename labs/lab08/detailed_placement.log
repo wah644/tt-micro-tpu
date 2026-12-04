@@ -15,14 +15,14 @@ Placement Analysis
 total displacement          0.0 u
 average displacement        0.0 u
 max displacement            0.0 u
-original HPWL           42095.7 u
-legalized HPWL          43972.1 u
-delta HPWL                    4 %
+original HPWL           42477.3 u
+legalized HPWL          44439.4 u
+delta HPWL                    5 %
 
-[INFO DPL-0020] Mirrored 658 instances
-[INFO DPL-0021] HPWL before           43972.1 u
-[INFO DPL-0022] HPWL after            42095.7 u
-[INFO DPL-0023] HPWL delta               -4.3 %
+[INFO DPL-0020] Mirrored 677 instances
+[INFO DPL-0021] HPWL before           44439.4 u
+[INFO DPL-0022] HPWL after            42477.3 u
+[INFO DPL-0023] HPWL delta               -4.4 %
 Setting global connections for newly added cells…
 [INFO] Setting global connections...
 [INFO ODB-0403] 0 connections made, 0 conflicts skipped.
@@ -30,13 +30,12 @@ Updating metrics…
 Cell type report:                       Count       Area
   Endcap cell                              78     342.45
   Tap cell                                348    1527.86
-  Tie cell                                  1       8.78
   Buffer                                   15     263.42
-  Timing Repair Buffer                    102    2217.15
+  Timing Repair Buffer                    137    2287.40
   Inverter                                 95     851.74
   Sequential cell                         194   13544.38
-  Multi-Input combinational cell          992   22509.58
-  Total                                  1825   41265.37
+  Multi-Input combinational cell          992   22524.95
+  Total                                  1859   41342.20
 Writing OpenROAD database to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/34-openroad-detailedplacement/tt_um_wah644_micro_tpu.odb'…
 Writing netlist to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/34-openroad-detailedplacement/tt_um_wah644_micro_tpu.nl.v'…
 Writing powered netlist to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/34-openroad-detailedplacement/tt_um_wah644_micro_tpu.pnl.v'…

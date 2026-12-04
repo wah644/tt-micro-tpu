@@ -1,14 +1,38 @@
 
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: B
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: VSS
 
 Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand2_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand2_ 
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai21_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai21_1 and gf180mcu_fd_sc_mcu7t5v0__oai21_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor2_1 
 -------------------------------------------|-------------------------------------------
 A1                                         |A1                                         
 A2                                         |A2                                         
@@ -19,31 +43,7 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nand2_1 and gf180mcu_fd_sc_mcu7t5v0__nand2_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: I0
-Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: I1
-Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: S
-Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__mux2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__mux2_2 
--------------------------------------------|-------------------------------------------
-I0                                         |I0                                         
-I1                                         |I1                                         
-S                                          |S                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__mux2_2 and gf180mcu_fd_sc_mcu7t5v0__mux2_2 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor2_1 and gf180mcu_fd_sc_mcu7t5v0__nor2_1 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (0) disconnected node: VDD
 Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (0) disconnected node: VNW
@@ -82,6 +82,470 @@ VSS                                        |VSS
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__xor2_1 and gf180mcu_fd_sc_mcu7t5v0__xor2_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand2_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand2_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand2_1 and gf180mcu_fd_sc_mcu7t5v0__nand2_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and3_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and3_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__and3_1 and gf180mcu_fd_sc_mcu7t5v0__and3_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_16 and gf180mcu_fd_sc_mcu7t5v0__fillcap_16 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_2  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_2  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_2 and gf180mcu_fd_sc_mcu7t5v0__buf_2 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_8 and gf180mcu_fd_sc_mcu7t5v0__fillcap_8 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: B
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai21_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai21_2 and gf180mcu_fd_sc_mcu7t5v0__oai21_2 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: B
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: C
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai211 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai211 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+C                                          |C                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai211_1 and gf180mcu_fd_sc_mcu7t5v0__oai211_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand3_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand3_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand3_1 and gf180mcu_fd_sc_mcu7t5v0__nand3_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: D
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: CLK
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: Q
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffq_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffq_1 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffq_1 and gf180mcu_fd_sc_mcu7t5v0__dffq_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_1 and gf180mcu_fd_sc_mcu7t5v0__clkinv_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_1  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_1  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_1 and gf180mcu_fd_sc_mcu7t5v0__buf_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: D
+Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: RN
+Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: CLK
+Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: Q
+Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffrnq |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffrnq 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+RN                                         |RN                                         
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 and gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: D
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: CLK
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: Q
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffq_4 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffq_4 
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dffq_4 and gf180mcu_fd_sc_mcu7t5v0__dffq_4 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: B1
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: B2
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi22_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi22_2 and gf180mcu_fd_sc_mcu7t5v0__aoi22_2 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: B1
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: B2
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi22_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi22_1 and gf180mcu_fd_sc_mcu7t5v0__aoi22_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: B1
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: B2
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai22_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai22_1 and gf180mcu_fd_sc_mcu7t5v0__oai22_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: A4
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor4_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor4_2 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor4_2 and gf180mcu_fd_sc_mcu7t5v0__nor4_2 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: I0
+Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: I1
+Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: S
+Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__mux2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__mux2_2 
+-------------------------------------------|-------------------------------------------
+I0                                         |I0                                         
+I1                                         |I1                                         
+S                                          |S                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__mux2_2 and gf180mcu_fd_sc_mcu7t5v0__mux2_2 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_32 and gf180mcu_fd_sc_mcu7t5v0__fillcap_32 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi21_2 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi21_2 (0) disconnected node: A2
@@ -131,106 +595,6 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__xor3_1 and gf180mcu_fd_sc_mcu7t5v0__xor3_1 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
--------------------------------------------|-------------------------------------------
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_16 and gf180mcu_fd_sc_mcu7t5v0__fillcap_16 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
--------------------------------------------|-------------------------------------------
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_8 and gf180mcu_fd_sc_mcu7t5v0__fillcap_8 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: B1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: B2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi22_ 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-B1                                         |B1                                         
-B2                                         |B2                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__aoi22_1 and gf180mcu_fd_sc_mcu7t5v0__aoi22_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor2_1 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nor2_1 and gf180mcu_fd_sc_mcu7t5v0__nor2_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 are equivalent.
-
 Cell gf180mcu_fd_sc_mcu7t5v0__and2_1 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__and2_1 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__and2_1 (0) disconnected node: Z
@@ -253,17 +617,19 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__and2_1 and gf180mcu_fd_sc_mcu7t5v0__and2_1 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_2 (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: VSS
 
 Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_2  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_2  
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor2_2 
 -------------------------------------------|-------------------------------------------
-I                                          |I                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
 Z                                          |Z                                          
 VDD                                        |VDD                                        
 VNW                                        |VNW                                        
@@ -271,89 +637,7 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__buf_2 and gf180mcu_fd_sc_mcu7t5v0__buf_2 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: D
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: CLK
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: Q
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffq_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffq_1 
--------------------------------------------|-------------------------------------------
-D                                          |D                                          
-CLK                                        |CLK                                        
-Q                                          |Q                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__dffq_1 and gf180mcu_fd_sc_mcu7t5v0__dffq_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_1 and gf180mcu_fd_sc_mcu7t5v0__clkinv_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_4  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_4  
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__buf_4 and gf180mcu_fd_sc_mcu7t5v0__buf_4 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__xor2_2 and gf180mcu_fd_sc_mcu7t5v0__xor2_2 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 (0) disconnected node: I
 Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 (0) disconnected node: Z
@@ -375,23 +659,19 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: B1
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: B2
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_1 (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: VSS
 
 Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai22_ 
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand2_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand2_ 
 -------------------------------------------|-------------------------------------------
 A1                                         |A1                                         
 A2                                         |A2                                         
-B1                                         |B1                                         
-B2                                         |B2                                         
 ZN                                         |ZN                                         
 VDD                                        |VDD                                        
 VNW                                        |VNW                                        
@@ -399,31 +679,7 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__oai22_1 and gf180mcu_fd_sc_mcu7t5v0__oai22_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: D
-Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: RN
-Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: CLK
-Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: Q
-Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffrnq |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffrnq 
--------------------------------------------|-------------------------------------------
-D                                          |D                                          
-RN                                         |RN                                         
-CLK                                        |CLK                                        
-Q                                          |Q                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 and gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand2_2 and gf180mcu_fd_sc_mcu7t5v0__nand2_2 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi21_1 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi21_1 (0) disconnected node: A2
@@ -477,30 +733,6 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__oai32_1 and gf180mcu_fd_sc_mcu7t5v0__oai32_1 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor3_4 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor3_4 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nor3_4 and gf180mcu_fd_sc_mcu7t5v0__nor3_4 are equivalent.
-
 Cell gf180mcu_fd_sc_mcu7t5v0__oai211_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai211_4 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__oai211_4 (0) disconnected node: B
@@ -527,17 +759,17 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__oai211_4 and gf180mcu_fd_sc_mcu7t5v0__oai211_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_1 (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_4 (0) disconnected node: VSS
 
 Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand3_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand3_ 
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor3_4 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor3_4 
 -------------------------------------------|-------------------------------------------
 A1                                         |A1                                         
 A2                                         |A2                                         
@@ -549,33 +781,7 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nand3_1 and gf180mcu_fd_sc_mcu7t5v0__nand3_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: A4
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor4_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor4_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor4_2 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-A4                                         |A4                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nor4_2 and gf180mcu_fd_sc_mcu7t5v0__nor4_2 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor3_4 and gf180mcu_fd_sc_mcu7t5v0__nor3_4 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__xnor2_1 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__xnor2_1 (0) disconnected node: A2
@@ -623,6 +829,28 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__or3_1 and gf180mcu_fd_sc_mcu7t5v0__or3_1 are equivalent.
 
+Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or2_1  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or2_1  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or2_1 and gf180mcu_fd_sc_mcu7t5v0__or2_1 are equivalent.
+
 Cell gf180mcu_fd_sc_mcu7t5v0__oai32_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai32_4 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__oai32_4 (0) disconnected node: A3
@@ -651,48 +879,6 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__oai32_4 and gf180mcu_fd_sc_mcu7t5v0__oai32_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_1  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_1  
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__buf_1 and gf180mcu_fd_sc_mcu7t5v0__buf_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nand2_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand2_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand2_ 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nand2_2 and gf180mcu_fd_sc_mcu7t5v0__nand2_2 are equivalent.
-
 Cell gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (0) disconnected node: A3
@@ -717,6 +903,30 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__xnor3_1 and gf180mcu_fd_sc_mcu7t5v0__xnor3_1 are equivalent.
 
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor3_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor3_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor3_1 and gf180mcu_fd_sc_mcu7t5v0__nor3_1 are equivalent.
+
 Cell gf180mcu_fd_sc_mcu7t5v0__xnor3_2 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__xnor3_2 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__xnor3_2 (0) disconnected node: A3
@@ -740,52 +950,6 @@ VSS                                        |VSS
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__xnor3_2 and gf180mcu_fd_sc_mcu7t5v0__xnor3_2 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: B
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai21_ 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-B                                          |B                                          
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__oai21_1 and gf180mcu_fd_sc_mcu7t5v0__oai21_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or2_1  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or2_1  
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__or2_1 and gf180mcu_fd_sc_mcu7t5v0__or2_1 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__nor2_2 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__nor2_2 (0) disconnected node: A2
@@ -833,23 +997,17 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 and gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: B
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: C
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai211_1 (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: VSS
 
 Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai211 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai211 
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
 -------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-B                                          |B                                          
-C                                          |C                                          
+I                                          |I                                          
 ZN                                         |ZN                                         
 VDD                                        |VDD                                        
 VNW                                        |VNW                                        
@@ -857,57 +1015,7 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__oai211_1 and gf180mcu_fd_sc_mcu7t5v0__oai211_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and3_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and3_1 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__and3_1 and gf180mcu_fd_sc_mcu7t5v0__and3_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: B
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: C
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi211 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi211 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-B                                          |B                                          
-C                                          |C                                          
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__aoi211_1 and gf180mcu_fd_sc_mcu7t5v0__aoi211_1 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_8 and gf180mcu_fd_sc_mcu7t5v0__clkinv_8 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__nand4_1 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__nand4_1 (0) disconnected node: A2
@@ -934,6 +1042,32 @@ VSS                                        |VSS
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__nand4_1 and gf180mcu_fd_sc_mcu7t5v0__nand4_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: B
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: C
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi211 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi211 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B                                          |B                                          
+C                                          |C                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi211_1 and gf180mcu_fd_sc_mcu7t5v0__aoi211_1 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__oai221_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai221_4 (0) disconnected node: A2
@@ -1031,30 +1165,6 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__dffrnq_4 and gf180mcu_fd_sc_mcu7t5v0__dffrnq_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: B
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai21_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai21_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai21_ 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-B                                          |B                                          
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__oai21_2 and gf180mcu_fd_sc_mcu7t5v0__oai21_2 are equivalent.
-
 Cell gf180mcu_fd_sc_mcu7t5v0__oai21_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai21_4 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__oai21_4 (0) disconnected node: B
@@ -1135,78 +1245,6 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__nand4_2 and gf180mcu_fd_sc_mcu7t5v0__nand4_2 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: A4
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or4_4  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or4_4  
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-A4                                         |A4                                         
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__or4_4 and gf180mcu_fd_sc_mcu7t5v0__or4_4 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor3_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor3_2 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__xor3_2 and gf180mcu_fd_sc_mcu7t5v0__xor3_2 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__xor2_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor2_2 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__xor2_2 and gf180mcu_fd_sc_mcu7t5v0__xor2_2 are equivalent.
-
 Cell gf180mcu_fd_sc_mcu7t5v0__oai222_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai222_4 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__oai222_4 (0) disconnected node: B1
@@ -1237,19 +1275,17 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__oai222_4 and gf180mcu_fd_sc_mcu7t5v0__oai222_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: VSS
 
 Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and2_2 
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
 -------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
+I                                          |I                                          
 Z                                          |Z                                          
 VDD                                        |VDD                                        
 VNW                                        |VNW                                        
@@ -1257,7 +1293,7 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__and2_2 and gf180mcu_fd_sc_mcu7t5v0__and2_2 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_4 (0) disconnected node: A2
@@ -1284,6 +1320,50 @@ VSS                                        |VSS
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__aoi211_4 and gf180mcu_fd_sc_mcu7t5v0__aoi211_4 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_4 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_4  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_4  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_4 and gf180mcu_fd_sc_mcu7t5v0__buf_4 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and3_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and3_2 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__and3_2 and gf180mcu_fd_sc_mcu7t5v0__and3_2 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__oai31_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai31_4 (0) disconnected node: A2
@@ -1337,74 +1417,6 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__nand4_4 and gf180mcu_fd_sc_mcu7t5v0__nand4_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor2_4 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor2_4 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nor2_4 and gf180mcu_fd_sc_mcu7t5v0__nor2_4 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: B1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: B2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi22_ 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-B1                                         |B1                                         
-B2                                         |B2                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__aoi22_2 and gf180mcu_fd_sc_mcu7t5v0__aoi22_2 are equivalent.
-
 Cell gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 (0) disconnected node: D
 Cell gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 (0) disconnected node: SETN
 Cell gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 (0) disconnected node: CLK
@@ -1428,6 +1440,26 @@ VSS                                        |VSS
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 and gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_4 and gf180mcu_fd_sc_mcu7t5v0__clkinv_4 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__inv_2 (0) disconnected node: I
 Cell gf180mcu_fd_sc_mcu7t5v0__inv_2 (0) disconnected node: ZN
@@ -1523,26 +1555,6 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__aoi21_4 and gf180mcu_fd_sc_mcu7t5v0__aoi21_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dlyb_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dlyb_1 
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__dlyb_1 and gf180mcu_fd_sc_mcu7t5v0__dlyb_1 are equivalent.
-
 Cell gf180mcu_fd_sc_mcu7t5v0__oai31_2 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai31_2 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__oai31_2 (0) disconnected node: A3
@@ -1591,6 +1603,46 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__xnor2_2 and gf180mcu_fd_sc_mcu7t5v0__xnor2_2 are equivalent.
 
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_3 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_3 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_3 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_3 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_3 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_3 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_3 and gf180mcu_fd_sc_mcu7t5v0__clkinv_3 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_2 and gf180mcu_fd_sc_mcu7t5v0__clkinv_2 are equivalent.
+
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_2 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_2 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__aoi211_2 (0) disconnected node: B
@@ -1617,142 +1669,16 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__aoi211_2 and gf180mcu_fd_sc_mcu7t5v0__aoi211_2 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
--------------------------------------------|-------------------------------------------
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_32 and gf180mcu_fd_sc_mcu7t5v0__fillcap_32 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_8 and gf180mcu_fd_sc_mcu7t5v0__clkinv_8 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand3_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand3_ 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nand3_4 and gf180mcu_fd_sc_mcu7t5v0__nand3_4 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_3  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_3  
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__buf_3 and gf180mcu_fd_sc_mcu7t5v0__buf_3 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkbuf |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkbuf 
--------------------------------------------|-------------------------------------------
-I                                          |I                                          
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 and gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: B1
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: B2
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai22_ 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-B1                                         |B1                                         
-B2                                         |B2                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__oai22_4 and gf180mcu_fd_sc_mcu7t5v0__oai22_4 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: B1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: B2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: C
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: B1
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: B2
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: C
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: VSS
 
 Subcircuit pins:
 Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi221 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi221 
@@ -1769,19 +1695,21 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__aoi221_2 and gf180mcu_fd_sc_mcu7t5v0__aoi221_2 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__aoi221_4 and gf180mcu_fd_sc_mcu7t5v0__aoi221_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: I
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nor2_4 (0) disconnected node: VSS
 
 Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__clkinv |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__clkinv 
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor2_4 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor2_4 
 -------------------------------------------|-------------------------------------------
-I                                          |I                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
 ZN                                         |ZN                                         
 VDD                                        |VDD                                        
 VNW                                        |VNW                                        
@@ -1789,7 +1717,31 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__clkinv_4 and gf180mcu_fd_sc_mcu7t5v0__clkinv_4 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nor2_4 and gf180mcu_fd_sc_mcu7t5v0__nor2_4 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__xor3_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor3_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor3_2 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__xor3_2 and gf180mcu_fd_sc_mcu7t5v0__xor3_2 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__oai221_1 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai221_1 (0) disconnected node: A2
@@ -1819,6 +1771,54 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__oai221_1 and gf180mcu_fd_sc_mcu7t5v0__oai221_1 are equivalent.
 
+Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__and2_2 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and2_2 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__and2_2 and gf180mcu_fd_sc_mcu7t5v0__and2_2 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: A4
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__or4_4 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or4_4  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or4_4  
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__or4_4 and gf180mcu_fd_sc_mcu7t5v0__or4_4 are equivalent.
+
 Cell gf180mcu_fd_sc_mcu7t5v0__nand2_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__nand2_4 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__nand2_4 (0) disconnected node: ZN
@@ -1840,32 +1840,6 @@ VSS                                        |VSS
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__nand2_4 and gf180mcu_fd_sc_mcu7t5v0__nand2_4 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: B
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__oai31_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai31_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai31_ 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-B                                          |B                                          
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__oai31_1 and gf180mcu_fd_sc_mcu7t5v0__oai31_1 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__dffq_2 (0) disconnected node: D
 Cell gf180mcu_fd_sc_mcu7t5v0__dffq_2 (0) disconnected node: CLK
@@ -1941,43 +1915,21 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__nor4_4 and gf180mcu_fd_sc_mcu7t5v0__nor4_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__tieh (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__tieh (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__tieh (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__tieh (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__tieh (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: A3
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__nand3_4 (0) disconnected node: VSS
 
 Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tieh   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tieh   
--------------------------------------------|-------------------------------------------
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__tieh and gf180mcu_fd_sc_mcu7t5v0__tieh are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: B1
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: B2
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: C
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__aoi221 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__aoi221 
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nand3_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nand3_ 
 -------------------------------------------|-------------------------------------------
 A1                                         |A1                                         
 A2                                         |A2                                         
-B1                                         |B1                                         
-B2                                         |B2                                         
-C                                          |C                                          
+A3                                         |A3                                         
 ZN                                         |ZN                                         
 VDD                                        |VDD                                        
 VNW                                        |VNW                                        
@@ -1985,7 +1937,53 @@ VPW                                        |VPW
 VSS                                        |VSS                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__aoi221_4 and gf180mcu_fd_sc_mcu7t5v0__aoi221_4 are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__nand3_4 and gf180mcu_fd_sc_mcu7t5v0__nand3_4 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: I
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: Z
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__buf_3 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__buf_3  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__buf_3  
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__buf_3 and gf180mcu_fd_sc_mcu7t5v0__buf_3 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: A1
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: A2
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: B1
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: B2
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: ZN
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: VNW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: VPW
+Cell gf180mcu_fd_sc_mcu7t5v0__oai22_4 (0) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__oai22_ |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__oai22_ 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+ZN                                         |ZN                                         
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+VPW                                        |VPW                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__oai22_4 and gf180mcu_fd_sc_mcu7t5v0__oai22_4 are equivalent.
 
 Cell gf180mcu_fd_sc_mcu7t5v0__oai211_2 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__oai211_2 (0) disconnected node: A2
@@ -2067,52 +2065,6 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__nor3_2 and gf180mcu_fd_sc_mcu7t5v0__nor3_2 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: ZN
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__nor3_1 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__nor3_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__nor3_1 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-ZN                                         |ZN                                         
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__nor3_1 and gf180mcu_fd_sc_mcu7t5v0__nor3_1 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_2 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__or2_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__or2_2  |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__or2_2  
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__or2_2 and gf180mcu_fd_sc_mcu7t5v0__or2_2 are equivalent.
-
 Cell gf180mcu_fd_sc_mcu7t5v0__and2_4 (0) disconnected node: A1
 Cell gf180mcu_fd_sc_mcu7t5v0__and2_4 (0) disconnected node: A2
 Cell gf180mcu_fd_sc_mcu7t5v0__and2_4 (0) disconnected node: Z
@@ -2135,156 +2087,102 @@ VSS                                        |VSS
 Cell pin lists are equivalent.
 Device classes gf180mcu_fd_sc_mcu7t5v0__and2_4 and gf180mcu_fd_sc_mcu7t5v0__and2_4 are equivalent.
 
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: A1
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: A2
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: A3
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: Z
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__and3_2 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and3_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and3_2 
--------------------------------------------|-------------------------------------------
-A1                                         |A1                                         
-A2                                         |A2                                         
-A3                                         |A3                                         
-Z                                          |Z                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__and3_2 and gf180mcu_fd_sc_mcu7t5v0__and3_2 are equivalent.
-
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: D
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: CLK
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: Q
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: VDD
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: VNW
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: VPW
-Cell gf180mcu_fd_sc_mcu7t5v0__dffq_4 (0) disconnected node: VSS
-
-Subcircuit pins:
-Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dffq_4 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dffq_4 
--------------------------------------------|-------------------------------------------
-D                                          |D                                          
-CLK                                        |CLK                                        
-Q                                          |Q                                          
-VDD                                        |VDD                                        
-VNW                                        |VNW                                        
-VPW                                        |VPW                                        
-VSS                                        |VSS                                        
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes gf180mcu_fd_sc_mcu7t5v0__dffq_4 and gf180mcu_fd_sc_mcu7t5v0__dffq_4 are equivalent.
-
-Cell tt_um_wah644_micro_tpu (0) disconnected node: ena
-Cell tt_um_wah644_micro_tpu (1) disconnected node: ena
-Class tt_um_wah644_micro_tpu (0):  Merged 421 parallel devices.
-Class tt_um_wah644_micro_tpu (1):  Merged 421 parallel devices.
-Cell tt_um_wah644_micro_tpu (0) disconnected node: ena
-Cell tt_um_wah644_micro_tpu (1) disconnected node: ena
+Class tt_um_wah644_micro_tpu (0):  Merged 449 parallel devices.
+Class tt_um_wah644_micro_tpu (1):  Merged 449 parallel devices.
 Subcircuit summary:
 Circuit 1: tt_um_wah644_micro_tpu          |Circuit 2: tt_um_wah644_micro_tpu          
 -------------------------------------------|-------------------------------------------
+gf180mcu_fd_sc_mcu7t5v0__oai21_1 (64)      |gf180mcu_fd_sc_mcu7t5v0__oai21_1 (64)      
+gf180mcu_fd_sc_mcu7t5v0__nor2_1 (133)      |gf180mcu_fd_sc_mcu7t5v0__nor2_1 (133)      
+gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (260->1 |gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (260->1 
+gf180mcu_fd_sc_mcu7t5v0__xor2_1 (79)       |gf180mcu_fd_sc_mcu7t5v0__xor2_1 (79)       
 gf180mcu_fd_sc_mcu7t5v0__nand2_1 (177)     |gf180mcu_fd_sc_mcu7t5v0__nand2_1 (177)     
-gf180mcu_fd_sc_mcu7t5v0__mux2_2 (55)       |gf180mcu_fd_sc_mcu7t5v0__mux2_2 (55)       
-gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (227->1 |gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (227->1 
-gf180mcu_fd_sc_mcu7t5v0__xor2_1 (77)       |gf180mcu_fd_sc_mcu7t5v0__xor2_1 (77)       
-gf180mcu_fd_sc_mcu7t5v0__aoi21_2 (7)       |gf180mcu_fd_sc_mcu7t5v0__aoi21_2 (7)       
-gf180mcu_fd_sc_mcu7t5v0__xor3_1 (16)       |gf180mcu_fd_sc_mcu7t5v0__xor3_1 (16)       
-gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (41->1 |gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (41->1 
-gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (152->1 |gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (152->1 
-gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (17)      |gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (17)      
-gf180mcu_fd_sc_mcu7t5v0__nor2_1 (134)      |gf180mcu_fd_sc_mcu7t5v0__nor2_1 (134)      
-gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (17)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 (17)     
-gf180mcu_fd_sc_mcu7t5v0__and2_1 (49)       |gf180mcu_fd_sc_mcu7t5v0__and2_1 (49)       
-gf180mcu_fd_sc_mcu7t5v0__buf_2 (38)        |gf180mcu_fd_sc_mcu7t5v0__buf_2 (38)        
+gf180mcu_fd_sc_mcu7t5v0__and3_1 (13)       |gf180mcu_fd_sc_mcu7t5v0__and3_1 (13)       
+gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (47->1 |gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (47->1 
+gf180mcu_fd_sc_mcu7t5v0__buf_2 (56)        |gf180mcu_fd_sc_mcu7t5v0__buf_2 (56)        
+gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (137->1 |gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (137->1 
+gf180mcu_fd_sc_mcu7t5v0__oai21_2 (11)      |gf180mcu_fd_sc_mcu7t5v0__oai21_2 (11)      
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (24)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (24)     
+gf180mcu_fd_sc_mcu7t5v0__oai211_1 (4)      |gf180mcu_fd_sc_mcu7t5v0__oai211_1 (4)      
+gf180mcu_fd_sc_mcu7t5v0__nand3_1 (54)      |gf180mcu_fd_sc_mcu7t5v0__nand3_1 (54)      
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 (96)       |gf180mcu_fd_sc_mcu7t5v0__dffq_1 (96)       
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (91)     |gf180mcu_fd_sc_mcu7t5v0__clkinv_1 (91)     
-gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (25)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (25)     
-gf180mcu_fd_sc_mcu7t5v0__buf_4 (5)         |gf180mcu_fd_sc_mcu7t5v0__buf_4 (5)         
-gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 (8)      |gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 (8)      
+gf180mcu_fd_sc_mcu7t5v0__buf_1 (40)        |gf180mcu_fd_sc_mcu7t5v0__buf_1 (40)        
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (20)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 (20)     
+gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (71)     |gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (71)     
+gf180mcu_fd_sc_mcu7t5v0__dffq_4 (1)        |gf180mcu_fd_sc_mcu7t5v0__dffq_4 (1)        
+gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (7)       |gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (7)       
+gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (17)      |gf180mcu_fd_sc_mcu7t5v0__aoi22_1 (17)      
 gf180mcu_fd_sc_mcu7t5v0__oai22_1 (34)      |gf180mcu_fd_sc_mcu7t5v0__oai22_1 (34)      
-gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (72)     |gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 (72)     
+gf180mcu_fd_sc_mcu7t5v0__nor4_2 (2)        |gf180mcu_fd_sc_mcu7t5v0__nor4_2 (2)        
+gf180mcu_fd_sc_mcu7t5v0__mux2_2 (55)       |gf180mcu_fd_sc_mcu7t5v0__mux2_2 (55)       
+gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (9->1) |gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (9->1) 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 (7)       |gf180mcu_fd_sc_mcu7t5v0__aoi21_2 (7)       
+gf180mcu_fd_sc_mcu7t5v0__xor3_1 (19)       |gf180mcu_fd_sc_mcu7t5v0__xor3_1 (19)       
+gf180mcu_fd_sc_mcu7t5v0__and2_1 (49)       |gf180mcu_fd_sc_mcu7t5v0__and2_1 (49)       
+gf180mcu_fd_sc_mcu7t5v0__xor2_2 (7)        |gf180mcu_fd_sc_mcu7t5v0__xor2_2 (7)        
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 (25)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 (25)     
+gf180mcu_fd_sc_mcu7t5v0__nand2_2 (14)      |gf180mcu_fd_sc_mcu7t5v0__nand2_2 (14)      
 gf180mcu_fd_sc_mcu7t5v0__aoi21_1 (51)      |gf180mcu_fd_sc_mcu7t5v0__aoi21_1 (51)      
 gf180mcu_fd_sc_mcu7t5v0__oai32_1 (1)       |gf180mcu_fd_sc_mcu7t5v0__oai32_1 (1)       
-gf180mcu_fd_sc_mcu7t5v0__nor3_4 (8)        |gf180mcu_fd_sc_mcu7t5v0__nor3_4 (8)        
 gf180mcu_fd_sc_mcu7t5v0__oai211_4 (1)      |gf180mcu_fd_sc_mcu7t5v0__oai211_4 (1)      
-gf180mcu_fd_sc_mcu7t5v0__nand3_1 (53)      |gf180mcu_fd_sc_mcu7t5v0__nand3_1 (53)      
-gf180mcu_fd_sc_mcu7t5v0__nor4_2 (2)        |gf180mcu_fd_sc_mcu7t5v0__nor4_2 (2)        
+gf180mcu_fd_sc_mcu7t5v0__nor3_4 (8)        |gf180mcu_fd_sc_mcu7t5v0__nor3_4 (8)        
 gf180mcu_fd_sc_mcu7t5v0__xnor2_1 (30)      |gf180mcu_fd_sc_mcu7t5v0__xnor2_1 (30)      
 gf180mcu_fd_sc_mcu7t5v0__or3_1 (7)         |gf180mcu_fd_sc_mcu7t5v0__or3_1 (7)         
+gf180mcu_fd_sc_mcu7t5v0__or2_1 (24)        |gf180mcu_fd_sc_mcu7t5v0__or2_1 (24)        
 gf180mcu_fd_sc_mcu7t5v0__oai32_4 (1)       |gf180mcu_fd_sc_mcu7t5v0__oai32_4 (1)       
-gf180mcu_fd_sc_mcu7t5v0__buf_1 (10)        |gf180mcu_fd_sc_mcu7t5v0__buf_1 (10)        
-gf180mcu_fd_sc_mcu7t5v0__nand2_2 (14)      |gf180mcu_fd_sc_mcu7t5v0__nand2_2 (14)      
-gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (7)       |gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (7)       
-gf180mcu_fd_sc_mcu7t5v0__xnor3_2 (6)       |gf180mcu_fd_sc_mcu7t5v0__xnor3_2 (6)       
-gf180mcu_fd_sc_mcu7t5v0__oai21_1 (63)      |gf180mcu_fd_sc_mcu7t5v0__oai21_1 (63)      
-gf180mcu_fd_sc_mcu7t5v0__or2_1 (23)        |gf180mcu_fd_sc_mcu7t5v0__or2_1 (23)        
-gf180mcu_fd_sc_mcu7t5v0__nor2_2 (9)        |gf180mcu_fd_sc_mcu7t5v0__nor2_2 (9)        
-gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 (17)     |gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 (17)     
-gf180mcu_fd_sc_mcu7t5v0__oai211_1 (4)      |gf180mcu_fd_sc_mcu7t5v0__oai211_1 (4)      
-gf180mcu_fd_sc_mcu7t5v0__and3_1 (13)       |gf180mcu_fd_sc_mcu7t5v0__and3_1 (13)       
-gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (7)      |gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (7)      
+gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (8)       |gf180mcu_fd_sc_mcu7t5v0__xnor3_1 (8)       
+gf180mcu_fd_sc_mcu7t5v0__nor3_1 (3)        |gf180mcu_fd_sc_mcu7t5v0__nor3_1 (3)        
+gf180mcu_fd_sc_mcu7t5v0__xnor3_2 (5)       |gf180mcu_fd_sc_mcu7t5v0__xnor3_2 (5)       
+gf180mcu_fd_sc_mcu7t5v0__nor2_2 (10)       |gf180mcu_fd_sc_mcu7t5v0__nor2_2 (10)       
+gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 (18)     |gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 (18)     
+gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (1)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (1)      
 gf180mcu_fd_sc_mcu7t5v0__nand4_1 (10)      |gf180mcu_fd_sc_mcu7t5v0__nand4_1 (10)      
+gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (7)      |gf180mcu_fd_sc_mcu7t5v0__aoi211_1 (7)      
 gf180mcu_fd_sc_mcu7t5v0__oai221_4 (1)      |gf180mcu_fd_sc_mcu7t5v0__oai221_4 (1)      
-gf180mcu_fd_sc_mcu7t5v0__inv_4 (9)         |gf180mcu_fd_sc_mcu7t5v0__inv_4 (9)         
-gf180mcu_fd_sc_mcu7t5v0__nand3_2 (9)       |gf180mcu_fd_sc_mcu7t5v0__nand3_2 (9)       
+gf180mcu_fd_sc_mcu7t5v0__inv_4 (7)         |gf180mcu_fd_sc_mcu7t5v0__inv_4 (7)         
+gf180mcu_fd_sc_mcu7t5v0__nand3_2 (8)       |gf180mcu_fd_sc_mcu7t5v0__nand3_2 (8)       
 gf180mcu_fd_sc_mcu7t5v0__dffrnq_4 (2)      |gf180mcu_fd_sc_mcu7t5v0__dffrnq_4 (2)      
-gf180mcu_fd_sc_mcu7t5v0__oai21_2 (12)      |gf180mcu_fd_sc_mcu7t5v0__oai21_2 (12)      
 gf180mcu_fd_sc_mcu7t5v0__oai21_4 (8)       |gf180mcu_fd_sc_mcu7t5v0__oai21_4 (8)       
 gf180mcu_fd_sc_mcu7t5v0__aoi222_2 (1)      |gf180mcu_fd_sc_mcu7t5v0__aoi222_2 (1)      
 gf180mcu_fd_sc_mcu7t5v0__nand4_2 (1)       |gf180mcu_fd_sc_mcu7t5v0__nand4_2 (1)       
-gf180mcu_fd_sc_mcu7t5v0__or4_4 (1)         |gf180mcu_fd_sc_mcu7t5v0__or4_4 (1)         
-gf180mcu_fd_sc_mcu7t5v0__xor3_2 (5)        |gf180mcu_fd_sc_mcu7t5v0__xor3_2 (5)        
-gf180mcu_fd_sc_mcu7t5v0__xor2_2 (9)        |gf180mcu_fd_sc_mcu7t5v0__xor2_2 (9)        
 gf180mcu_fd_sc_mcu7t5v0__oai222_4 (2)      |gf180mcu_fd_sc_mcu7t5v0__oai222_4 (2)      
-gf180mcu_fd_sc_mcu7t5v0__and2_2 (3)        |gf180mcu_fd_sc_mcu7t5v0__and2_2 (3)        
-gf180mcu_fd_sc_mcu7t5v0__aoi211_4 (6)      |gf180mcu_fd_sc_mcu7t5v0__aoi211_4 (6)      
+gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (1)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (1)     
+gf180mcu_fd_sc_mcu7t5v0__aoi211_4 (5)      |gf180mcu_fd_sc_mcu7t5v0__aoi211_4 (5)      
+gf180mcu_fd_sc_mcu7t5v0__buf_4 (3)         |gf180mcu_fd_sc_mcu7t5v0__buf_4 (3)         
+gf180mcu_fd_sc_mcu7t5v0__and3_2 (1)        |gf180mcu_fd_sc_mcu7t5v0__and3_2 (1)        
 gf180mcu_fd_sc_mcu7t5v0__oai31_4 (2)       |gf180mcu_fd_sc_mcu7t5v0__oai31_4 (2)       
 gf180mcu_fd_sc_mcu7t5v0__nand4_4 (1)       |gf180mcu_fd_sc_mcu7t5v0__nand4_4 (1)       
-gf180mcu_fd_sc_mcu7t5v0__nor2_4 (9)        |gf180mcu_fd_sc_mcu7t5v0__nor2_4 (9)        
-gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (1)     |gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 (1)     
-gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (7)       |gf180mcu_fd_sc_mcu7t5v0__aoi22_2 (7)       
 gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 (2)      |gf180mcu_fd_sc_mcu7t5v0__dffsnq_2 (2)      
-gf180mcu_fd_sc_mcu7t5v0__inv_2 (6)         |gf180mcu_fd_sc_mcu7t5v0__inv_2 (6)         
+gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (1)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (1)      
+gf180mcu_fd_sc_mcu7t5v0__inv_2 (4)         |gf180mcu_fd_sc_mcu7t5v0__inv_2 (4)         
 gf180mcu_fd_sc_mcu7t5v0__and4_1 (2)        |gf180mcu_fd_sc_mcu7t5v0__and4_1 (2)        
 gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 (2)      |gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 (2)      
 gf180mcu_fd_sc_mcu7t5v0__aoi21_4 (2)       |gf180mcu_fd_sc_mcu7t5v0__aoi21_4 (2)       
-gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (23)       |gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (23)       
-gf180mcu_fd_sc_mcu7t5v0__oai31_2 (2)       |gf180mcu_fd_sc_mcu7t5v0__oai31_2 (2)       
+gf180mcu_fd_sc_mcu7t5v0__oai31_2 (3)       |gf180mcu_fd_sc_mcu7t5v0__oai31_2 (3)       
 gf180mcu_fd_sc_mcu7t5v0__xnor2_2 (3)       |gf180mcu_fd_sc_mcu7t5v0__xnor2_2 (3)       
-gf180mcu_fd_sc_mcu7t5v0__aoi211_2 (6)      |gf180mcu_fd_sc_mcu7t5v0__aoi211_2 (6)      
-gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (5->1) |gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (5->1) 
-gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (1)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_8 (1)      
-gf180mcu_fd_sc_mcu7t5v0__nand3_4 (1)       |gf180mcu_fd_sc_mcu7t5v0__nand3_4 (1)       
-gf180mcu_fd_sc_mcu7t5v0__buf_3 (1)         |gf180mcu_fd_sc_mcu7t5v0__buf_3 (1)         
-gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (8)      |gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 (8)      
-gf180mcu_fd_sc_mcu7t5v0__oai22_4 (1)       |gf180mcu_fd_sc_mcu7t5v0__oai22_4 (1)       
-gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (1)      |gf180mcu_fd_sc_mcu7t5v0__aoi221_2 (1)      
-gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (1)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_4 (1)      
+gf180mcu_fd_sc_mcu7t5v0__clkinv_3 (2)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_3 (2)      
+gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (1)      |gf180mcu_fd_sc_mcu7t5v0__clkinv_2 (1)      
+gf180mcu_fd_sc_mcu7t5v0__aoi211_2 (7)      |gf180mcu_fd_sc_mcu7t5v0__aoi211_2 (7)      
+gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (4)      |gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (4)      
+gf180mcu_fd_sc_mcu7t5v0__nor2_4 (9)        |gf180mcu_fd_sc_mcu7t5v0__nor2_4 (9)        
+gf180mcu_fd_sc_mcu7t5v0__xor3_2 (2)        |gf180mcu_fd_sc_mcu7t5v0__xor3_2 (2)        
 gf180mcu_fd_sc_mcu7t5v0__oai221_1 (1)      |gf180mcu_fd_sc_mcu7t5v0__oai221_1 (1)      
+gf180mcu_fd_sc_mcu7t5v0__and2_2 (3)        |gf180mcu_fd_sc_mcu7t5v0__and2_2 (3)        
+gf180mcu_fd_sc_mcu7t5v0__or4_4 (1)         |gf180mcu_fd_sc_mcu7t5v0__or4_4 (1)         
 gf180mcu_fd_sc_mcu7t5v0__nand2_4 (5)       |gf180mcu_fd_sc_mcu7t5v0__nand2_4 (5)       
-gf180mcu_fd_sc_mcu7t5v0__oai31_1 (1)       |gf180mcu_fd_sc_mcu7t5v0__oai31_1 (1)       
 gf180mcu_fd_sc_mcu7t5v0__dffq_2 (2)        |gf180mcu_fd_sc_mcu7t5v0__dffq_2 (2)        
 gf180mcu_fd_sc_mcu7t5v0__or4_1 (1)         |gf180mcu_fd_sc_mcu7t5v0__or4_1 (1)         
 gf180mcu_fd_sc_mcu7t5v0__nor4_4 (1)        |gf180mcu_fd_sc_mcu7t5v0__nor4_4 (1)        
-gf180mcu_fd_sc_mcu7t5v0__tieh (1)          |gf180mcu_fd_sc_mcu7t5v0__tieh (1)          
-gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (3)      |gf180mcu_fd_sc_mcu7t5v0__aoi221_4 (3)      
+gf180mcu_fd_sc_mcu7t5v0__nand3_4 (1)       |gf180mcu_fd_sc_mcu7t5v0__nand3_4 (1)       
+gf180mcu_fd_sc_mcu7t5v0__buf_3 (3)         |gf180mcu_fd_sc_mcu7t5v0__buf_3 (3)         
+gf180mcu_fd_sc_mcu7t5v0__oai22_4 (1)       |gf180mcu_fd_sc_mcu7t5v0__oai22_4 (1)       
 gf180mcu_fd_sc_mcu7t5v0__oai211_2 (1)      |gf180mcu_fd_sc_mcu7t5v0__oai211_2 (1)      
 gf180mcu_fd_sc_mcu7t5v0__aoi222_4 (1)      |gf180mcu_fd_sc_mcu7t5v0__aoi222_4 (1)      
-gf180mcu_fd_sc_mcu7t5v0__nor3_2 (2)        |gf180mcu_fd_sc_mcu7t5v0__nor3_2 (2)        
-gf180mcu_fd_sc_mcu7t5v0__nor3_1 (2)        |gf180mcu_fd_sc_mcu7t5v0__nor3_1 (2)        
-gf180mcu_fd_sc_mcu7t5v0__or2_2 (1)         |gf180mcu_fd_sc_mcu7t5v0__or2_2 (1)         
+gf180mcu_fd_sc_mcu7t5v0__nor3_2 (1)        |gf180mcu_fd_sc_mcu7t5v0__nor3_2 (1)        
 gf180mcu_fd_sc_mcu7t5v0__and2_4 (1)        |gf180mcu_fd_sc_mcu7t5v0__and2_4 (1)        
-gf180mcu_fd_sc_mcu7t5v0__and3_2 (1)        |gf180mcu_fd_sc_mcu7t5v0__and3_2 (1)        
-gf180mcu_fd_sc_mcu7t5v0__dffq_4 (1)        |gf180mcu_fd_sc_mcu7t5v0__dffq_4 (1)        
-Number of devices: 1435                    |Number of devices: 1435                    
-Number of nets: 1451                       |Number of nets: 1451                       
+Number of devices: 1469                    |Number of devices: 1469                    
+Number of nets: 1486                       |Number of nets: 1486                       
 ---------------------------------------------------------------------------------------
 Resolving symmetries by property value.
 Resolving symmetries by pin name.
@@ -2295,13 +2193,6 @@ Circuit 1: tt_um_wah644_micro_tpu          |Circuit 2: tt_um_wah644_micro_tpu
 -------------------------------------------|-------------------------------------------
 uo_out[3]                                  |uo_out[3]                                  
 uio_out[4]                                 |uio_out[4]                                 
-uo_out[1]                                  |uo_out[1]                                  
-uo_out[0]                                  |uo_out[0]                                  
-uo_out[4]                                  |uo_out[4]                                  
-uo_out[2]                                  |uo_out[2]                                  
-uo_out[5]                                  |uo_out[5]                                  
-uo_out[6]                                  |uo_out[6]                                  
-uo_out[7]                                  |uo_out[7]                                  
 uio_oe[0]                                  |uio_oe[0]                                  
 uio_oe[1]                                  |uio_oe[1]                                  
 uio_oe[2]                                  |uio_oe[2]                                  
@@ -2310,24 +2201,32 @@ uio_oe[4]                                  |uio_oe[4]
 uio_oe[5]                                  |uio_oe[5]                                  
 uio_oe[6]                                  |uio_oe[6]                                  
 uio_oe[7]                                  |uio_oe[7]                                  
+uo_out[1]                                  |uo_out[1]                                  
+uo_out[0]                                  |uo_out[0]                                  
+uo_out[4]                                  |uo_out[4]                                  
+uo_out[2]                                  |uo_out[2]                                  
+uo_out[5]                                  |uo_out[5]                                  
+uo_out[6]                                  |uo_out[6]                                  
+uo_out[7]                                  |uo_out[7]                                  
 clk                                        |clk                                        
 rst_n                                      |rst_n                                      
-uio_in[7]                                  |uio_in[7]                                  
 uio_in[6]                                  |uio_in[6]                                  
 uio_in[5]                                  |uio_in[5]                                  
+uio_in[7]                                  |uio_in[7]                                  
 uio_in[4]                                  |uio_in[4]                                  
 uio_in[3]                                  |uio_in[3]                                  
 uio_in[2]                                  |uio_in[2]                                  
 uio_in[1]                                  |uio_in[1]                                  
-ui_in[6]                                   |ui_in[6]                                   
-ui_in[7]                                   |ui_in[7]                                   
-ui_in[5]                                   |ui_in[5]                                   
-ui_in[4]                                   |ui_in[4]                                   
-ui_in[3]                                   |ui_in[3]                                   
 uio_in[0]                                  |uio_in[0]                                  
+ui_in[6]                                   |ui_in[6]                                   
+ui_in[5]                                   |ui_in[5]                                   
+ui_in[7]                                   |ui_in[7]                                   
+ui_in[3]                                   |ui_in[3]                                   
+ui_in[4]                                   |ui_in[4]                                   
 ui_in[2]                                   |ui_in[2]                                   
-ui_in[0]                                   |ui_in[0]                                   
 ui_in[1]                                   |ui_in[1]                                   
+ui_in[0]                                   |ui_in[0]                                   
+ena                                        |ena                                        
 uio_out[3]                                 |uio_out[3]                                 
 uio_out[7]                                 |uio_out[7]                                 
 uio_out[6]                                 |uio_out[6]                                 
@@ -2337,7 +2236,6 @@ uio_out[1]                                 |uio_out[1]
 uio_out[0]                                 |uio_out[0]                                 
 VPWR                                       |VPWR                                       
 VGND                                       |VGND                                       
-ena                                        |ena                                        
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes tt_um_wah644_micro_tpu and tt_um_wah644_micro_tpu are equivalent.

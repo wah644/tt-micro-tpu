@@ -18,15 +18,17 @@ array. Zero operands are isolated so that the multipliers stop switching.
 | metric | value |
 |---|---|
 | clock | 25 MHz (40 ns), closes at all 9 PVT/RC corners |
-| worst setup slack | +11.05 ns (slow 125 C / 3.0 V / max RC); +23.7 ns typical |
-| worst hold slack | +0.19 ns (fast corner) |
-| functional cell area A_logic | 40,962 um^2 (1,431 cells, 194 flip-flops) |
-| Ugross = A_logic / A_tile | **73.5 %** (target >= 60 %) |
-| Ucore = A_logic / A_core | 78.8 % |
+| worst setup slack | +10.03 ns (slow 125 C / 3.0 V / max RC); +23.7 ns typical |
+| worst hold slack | +0.13 ns (fast corner) |
+| functional cell area A_logic | 40,477 um^2 (1,465 cells, 194 flip-flops) |
+| Ugross = A_logic / A_tile | **72.7 %** (target >= 60 %) |
+| Ucore = A_logic / A_core | 77.9 % |
+| max-slew / max-cap violations | 0 / 0 at all 9 corners |
 | routing DRC / Magic DRC / KLayout GF180 DRC | 0 / 0 / pass |
 | LVS (Netgen) | circuits match uniquely |
 | antenna violations | 0 |
-| Tiny Tapeout precheck | 12/12 checks pass |
+| Tiny Tapeout precheck | 13/13 checks pass (current GitHub version: KLayout 0.30.8, full GF180 deck, 0 violations) |
+| GitHub workflows (replayed locally for shuttle GF 26e) | gds, precheck, gl_test, test and docs pass: [labs/lab15/github_ci_replay](labs/lab15/github_ci_replay/README.md) |
 | tests | 13/13 cocotb tests pass on RTL **and** on the gate-level netlist |
 
 ## Repository layout

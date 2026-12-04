@@ -24,33 +24,50 @@ NOTES = [
     ("i2_fan25_c40", "max fanout 25, 40 ns", "more slew violations"),
     ("j1_inreg1", "input registers on, 40 ns", "setup +10.7 ns"),
     ("j2_inreg0", "input registers off, 40 ns", "setup +4.0 ns"),
-    ("k1_slew30", "slew repair margin 30/25 %", "slow-corner slew 75 -> 6: CHOSEN"),
+    ("k1_slew30", "slew repair margin 30/25 %", "slow-corner slew 75 -> 6 (first tapeout candidate)"),
     ("k2_fan16", "max fanout 16", None),
-    ("sens_c30", "final config at 30 ns", "still closes (+1.0 ns)"),
-    ("sens_c20", "final config at 20 ns", "fails slow corner by 5.1 ns"),
+    ("sens_c30", "final config at 30 ns", "still closes (+0.03 ns): worst-case limit ~33 MHz"),
+    ("sens_c20", "final config at 20 ns", "fails slow corner by 5.2 ns"),
     ("baseline_int4", "INT4-only baseline, final flow", "controlled baseline"),
+    # --- warning clean-up round (remaining slew / cap violations) ---
+    ("n3_ctsbuf24", "clock leaves clkbuf_2/4 only", "clock-root cap violation gone"),
+    ("n1_ctsbuf24_s35", "+ slew margin 35/30 %", "4 slow-corner slew left"),
+    ("n4_s35_d75", "slew margin 35/30 %, normal clock leaves", "cap violation back"),
+    ("n2_ctswire150_s35", "clock max wire 150 um", "clock skew 1.26 ns: rejected"),
+    ("p1_cts24_s40_35", "placement-stage slew margin 40 %", "OpenROAD repair crashed (1,333 nets to repair)"),
+    ("p2_cts24_s35_40", "post-route slew margin 40 %", "0 slew/cap but 2,002 EST-0026 estimator warnings"),
+    ("p4_cts24_s35_d80", "density 80 %", None),
+    ("q1_cts24_pnr3_d75", "repair at tt+ss+ff corners (PNR_CORNERS)", "no help"),
+    ("q3_cts24_pnr9_d75", "repair at all 9 corners", "identical to q1"),
+    ("r4_cts24_s30_40_d75", "post-route slew margin 40 %", "0 slew/cap but EST-0026 warnings"),
+    ("s2_cts24_s30_wl100", "buffer wires > 100 um", "0 slew/cap, but dlyb_1 delay cells used as wire buffers"),
+    ("t2_cts24_wl120", "buffer wires > 120 um", "16 delay-cell wire buffers cost setup slack"),
+    ("u4_cts24_nodly", "no dly* cells as buffers", None),
+    ("u2_cts24_wl120_nodly", "wires > 120 um, no dly* cells", "all clean"),
+    ("u3_cts24_wl150_nodly", "wires > 150 um, no dly* cells", "all clean: CHOSEN (= FINAL)"),
 ]
 
 
 def main():
-    rows = ["| run | what changed | A_logic (um2) | Ugross | Ucore | setup WNS (ns) | hold WNS (ns) | slew vio (worst corner) | DRC | LVS | note |",
-            "|---|---|---|---|---|---|---|---|---|---|---|"]
+    rows = ["| run | what changed | A_logic (um2) | Ugross | Ucore | setup WNS (ns) | hold WNS (ns) | slew vio | cap vio | DRC | LVS | note |",
+            "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for name, what, note in NOTES:
         run = os.path.join(EXP, name, "runs", "wokwi")
         if not os.path.exists(os.path.join(run, "final", "metrics.json")):
-            rows.append(f"| {name} | {what} | - | - | - | - | - | - | - | - | flow stopped: {note or 'placement failed (design too large for the tile)'} |")
+            rows.append(f"| {name} | {what} | - | - | - | - | - | - | - | - | - | flow stopped: {note or 'placement failed (design too large for the tile)'} |")
             continue
         r = summarise(run)
         rows.append(f"| {name} | {what} | {r['a_logic']:.0f} | {r['ugross']:.1%} | {r['ucore']:.1%} | "
-                    f"{r['wns']:.2f} | {r['whs']:.2f} | {r['slew_vio']} | {r['magic_drc']} | {r['lvs']} | {note or ''} |")
+                    f"{r['wns']:.2f} | {r['whs']:.2f} | {r['slew_vio']} | {r['cap_vio']} | {r['magic_drc']} | {r['lvs']} | {note or ''} |")
     r = summarise(os.path.join(REPO, "runs", "wokwi"))
     rows.append(f"| **FINAL** | official run in this repo | {r['a_logic']:.0f} | {r['ugross']:.1%} | {r['ucore']:.1%} | "
-                f"{r['wns']:.2f} | {r['whs']:.2f} | {r['slew_vio']} | {r['magic_drc']} | {r['lvs']} | tapeout candidate |")
+                f"{r['wns']:.2f} | {r['whs']:.2f} | {r['slew_vio']} | {r['cap_vio']} | {r['magic_drc']} | {r['lvs']} | tapeout candidate |")
     out = os.path.join(REPO, "labs", "experiments.md")
     with open(out, "w") as f:
         f.write("# Place-and-route experiments (CCEN 621 Micro-TPU)\n\n"
                 "All runs: LibreLane 3.0.14, gf180mcuD, 1x1 tile (346.64 x 160.72 um). "
-                "A_logic excludes fill/tap/endcap/decap cells (course definition).\n\n")
+                "A_logic excludes fill/tap/endcap/decap cells (course definition). "
+                "slew/cap vio = sign-off max-transition / max-capacitance violations summed over 9 corners.\n\n")
         f.write("\n".join(rows) + "\n")
     print("\n".join(rows))
 

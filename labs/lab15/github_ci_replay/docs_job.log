@@ -1,0 +1,12 @@
+Documentation check passed successfully.
+CHECK-DOCS rc=0
+2026-12-04 18:28:57,385 - project    - INFO     - creating project datasheet
+2026-12-04 18:28:57,388 - doc_utils  - INFO     - ['pandoc', '/work/docs/info.md', '--shift-heading-level-by=-1', '-f', 'markdown-auto_identifiers+autolink_bare_uris-citations-definition_lists+emoji-example_lists-fancy_lists+lists_without_preceding_blankline-fenced_divs', '-t', 'typst-citations', '--wrap=preserve']
+2026-12-04 18:28:59,109 - font_manager - INFO     - generated new fontManager
+2026-12-04 18:28:59,112 - project    - INFO     - writing datasheet to ./docs/doc.typ
+2026-12-04 18:28:59,113 - doc_utils  - INFO     - ['typst', 'compile', './docs/doc.typ', 'datasheet.pdf', '--root', '.', '--font-path', './tt/docs/typst/resources/fonts']
+downloading @preview/tiaoma:0.3.0
+450.6 KiB / 450.6 KiB (100 %) 450.6 KiB/s in 101.11 ms ETA: 0 s
+
+CREATE-PDF rc=0
+-rw-r--r-- 1 root root 49064 Dec  4 18:29 datasheet.pdf

@@ -171,15 +171,15 @@ def numerics():
 
 # 6. detailed routing convergence -------------------------------------------------------
 def drt():
-    final = [258, 65, 38, 1, 1, 0]
+    final = [265, 54, 27, 0]
     two_row = [int(x) for x in open("/Volumes/Shuttle/ccen621/archive/e1_m2_drt_violations.txt").read().split()]
     fig, ax = plt.subplots(figsize=(7.2, 3.2))
     ax.plot(range(1, len(two_row) + 1), two_row, color=S2, lw=2, label="2 result rows (90% full): never converges")
     ax.plot(range(1, len(final) + 1), [max(v, 0.8) for v in final], color=S1, lw=2, marker="o", ms=6,
-            mec="white", mew=1.5, label="final design (79% core): 0 violations")
+            mec="white", mew=1.5, label="final design (78% core): 0 violations")
     ax.set_yscale("log")
     ax.set_xlabel("detailed-routing iteration"); ax.set_ylabel("design-rule violations (log scale)")
-    ax.text(len(final) + 0.5, 1, "0 after 6 iterations", fontsize=7.8, color=INK, va="center")
+    ax.text(len(final) + 0.5, 1, "0 after 4 iterations", fontsize=7.8, color=INK, va="center")
     ax.text(len(two_row), two_row[-1] * 0.45, f"{two_row[-1]} violations after {len(two_row)} iterations\n(stopped after 3 h)",
             fontsize=7.8, color=INK, ha="right", va="top")
     ax.set_ylim(0.5, 40000)

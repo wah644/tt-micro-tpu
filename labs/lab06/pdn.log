@@ -20,12 +20,11 @@ Updating metrics…
 Cell type report:                       Count       Area
   Endcap cell                              78     342.45
   Tap cell                                348    1527.86
-  Tie cell                                  1       8.78
   Buffer                                   15     197.57
   Inverter                                 95     834.18
   Sequential cell                         194   13410.48
   Multi-Input combinational cell          992   19065.31
-  Total                                  1723   35386.62
+  Total                                  1722   35377.84
 Writing OpenROAD database to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/21-openroad-generatepdn/tt_um_wah644_micro_tpu.odb'…
 Writing netlist to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/21-openroad-generatepdn/tt_um_wah644_micro_tpu.nl.v'…
 Writing powered netlist to '/Volumes/Shuttle/ccen621/ccen621-ttgf/runs/wokwi/21-openroad-generatepdn/tt_um_wah644_micro_tpu.pnl.v'…

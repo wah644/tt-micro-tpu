@@ -9,11 +9,11 @@ processing elements (PEs) arranged 2x2 multiply a stream of activation vectors b
 stationary 2x2 weight matrix, like a miniature Google TPU.
 
 ```
-   activation row 0 --> PE00 --> PE01          PE(r,c) holds weight W[r][c]
-                         |         |           activations flow east,
-   activation row 1 --> PE10 --> PE11          partial sums flow south
-                         |         |
-                        C[0]      C[1]  --> 12-bit saturating accumulators
+x0 (row 0) --> PE00 --> PE01     PE(r,c) holds W[r][c]
+                |        |       activations flow east,
+x1 (row 1) --> PE10 --> PE11     partial sums flow south
+                |        |
+               C[0]     C[1]     12-bit saturating bank
 ```
 
 Key features (CCEN 621/785 Project 2):
